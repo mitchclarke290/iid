@@ -1,0 +1,373 @@
+{
+  "account_id": "10100936830635952",
+  "ad_active_time": "0",
+  "adset": {
+    "id": "52520945031638"
+  },
+  "adset_id": "52520945031638",
+  "bid_type": "ABSOLUTE_OCPM",
+  "campaign": {
+    "id": "52520945041638"
+  },
+  "campaign_id": "52520945041638",
+  "configured_status": "ACTIVE",
+  "id": "52521174794038",
+  "conversion_specs": [
+    {
+      "action.type": [
+        "offsite_conversion"
+      ],
+      "conversion_id": [
+        "1559224040815760"
+      ]
+    }
+  ],
+  "created_time": "2026-11-20T12:14:44-0800",
+  "creative": {
+    "id": "2055135131861559"
+  },
+  "demolink_hash": "AQJ-SqmsuE_vGbuyWCh38ok37eo",
+  "display_sequence": 0,
+  "effective_status": "CAMPAIGN_PAUSED",
+  "engagement_audience": false,
+  "last_updated_by_app_id": "119211728144504",
+  "name": "Multi-Image",
+  "preview_shareable_link": "https://fb.me/1WHAMnXuIc8wKpK",
+  "source_ad": {
+    "id": "52520945816238"
+  },
+  "source_ad_id": "52520945816238",
+  "status": "ACTIVE",
+  "targeting": {
+    "age_max": 54,
+    "age_min": 25,
+    "excluded_custom_audiences": [
+      {
+        "id": "6550006205034",
+        "name": "Purchase_14D_Pixel"
+      },
+      {
+        "id": "6550006214834",
+        "name": "Purchase_14D_Shopping"
+      },
+      {
+        "id": "6571211914834",
+        "name": "Shopify Audiences - Existing Customers Plus (Eat Clean Bro)"
+      }
+    ],
+    "flexible_spec": [
+      {
+        "interests": [
+          {
+            "id": "6002933862573",
+            "name": "Human nutrition"
+          },
+          {
+            "id": "6003277229371",
+            "name": "Physical fitness"
+          },
+          {
+            "id": "6003473077165",
+            "name": "Weight training"
+          },
+          {
+            "id": "6003648059946",
+            "name": "Bodybuilding"
+          }
+        ]
+      }
+    ],
+    "geo_locations": {
+      "regions": [
+        {
+          "key": "3849",
+          "name": "Connecticut",
+          "country": "US"
+        },
+        {
+          "key": "3852",
+          "name": "Florida",
+          "country": "US"
+        },
+        {
+          "key": "3853",
+          "name": "Georgia",
+          "country": "US"
+        },
+        {
+          "key": "3864",
+          "name": "Massachusetts",
+          "country": "US"
+        },
+        {
+          "key": "3873",
+          "name": "New Jersey",
+          "country": "US"
+        },
+        {
+          "key": "3875",
+          "name": "New York",
+          "country": "US"
+        },
+        {
+          "key": "3881",
+          "name": "Pennsylvania",
+          "country": "US"
+        }
+      ],
+      "location_types": [
+        "frequently_in",
+        "home",
+        "recent"
+      ]
+    },
+    "targeting_automation": {
+      "advantage_audience": 0,
+      "individual_setting": {
+        "geo": 1
+      }
+    },
+    "user_age_unknown": false,
+    "publisher_platforms": [
+      "facebook",
+      "instagram",
+      "whatsapp"
+    ],
+    "facebook_positions": [
+      "story",
+      "facebook_reels"
+    ],
+    "instagram_positions": [
+      "story",
+      "reels"
+    ],
+    "device_platforms": [
+      "mobile",
+      "desktop"
+    ],
+    "whatsapp_positions": [
+      "status"
+    ]
+  },
+  "tracking_and_conversion_with_defaults": {
+    "default_conversion": [
+      {
+        "action.type": [
+          "offsite_conversion"
+        ],
+        "conversion_id": [
+          "1559224040815760"
+        ]
+      }
+    ],
+    "default_tracking": [
+      {
+        "action.type": [
+          "offsite_conversion"
+        ],
+        "fb_pixel": [
+          "562682097266394"
+        ]
+      },
+      {
+        "action.type": [
+          "commerce_event"
+        ],
+        "page": [
+          "503918629684295"
+        ]
+      },
+      {
+        "action.type": [
+          "landing_page_view"
+        ]
+      },
+      {
+        "action.type": [
+          "onsite_conversion"
+        ],
+        "conversion_id": [
+          "6481958571912014",
+          "9848909215236359",
+          "9863175400448261",
+          "9941487715899530",
+          "10079126682172445",
+          "23902638056089748",
+          "24092590183709665",
+          "24376838508569224",
+          "30187388507576589",
+          "30463838979898665"
+        ]
+      },
+      {
+        "action.type": [
+          "onsite_conversion"
+        ],
+        "conversion_id": [
+          "9556476904453623"
+        ]
+      },
+      {
+        "action.type": [
+          "onsite_conversion"
+        ]
+      },
+      {
+        "action.type": [
+          "post_engagement"
+        ],
+        "page": [
+          "503918629684295"
+        ],
+        "post": [
+          "1582015930627874"
+        ]
+      },
+      {
+        "action.type": [
+          "resurfaced_ad_impression"
+        ],
+        "page": [
+          "503918629684295"
+        ],
+        "post": [
+          "1582015930627874"
+        ]
+      },
+      {
+        "action.type": [
+          "post_interaction_gross"
+        ],
+        "page": [
+          "503918629684295"
+        ],
+        "post": [
+          "1582015930627874"
+        ]
+      },
+      {
+        "action.type": [
+          "attention_event"
+        ],
+        "creative": [
+          "2055135131861559"
+        ]
+      },
+      {
+        "action.type": [
+          "link_click"
+        ],
+        "post": [
+          "1582015930627874"
+        ],
+        "post.wall": [
+          "503918629684295"
+        ]
+      },
+      {
+        "action.type": [
+          "faqs_sticker_icebreaker_click"
+        ],
+        "page": [
+          "503918629684295"
+        ],
+        "post": [
+          "1582015930627874"
+        ]
+      },
+      {
+        "action.type": [
+          "resurfaced_ad_clicks"
+        ],
+        "page": [
+          "503918629684295"
+        ],
+        "post": [
+          "1582015930627874"
+        ]
+      }
+    ]
+  },
+  "tracking_specs": [
+    {
+      "action.type": [
+        "offsite_conversion"
+      ],
+      "fb_pixel": [
+        "562682097266394"
+      ]
+    },
+    {
+      "action.type": [
+        "commerce_event"
+      ],
+      "page": [
+        "503918629684295"
+      ]
+    },
+    {
+      "action.type": [
+        "onsite_conversion"
+      ],
+      "conversion_id": [
+        "6481958571912014",
+        "9848909215236359",
+        "9863175400448261",
+        "9941487715899530",
+        "10079126682172445",
+        "23902638056089748",
+        "24092590183709665",
+        "24376838508569224",
+        "30187388507576589",
+        "30463838979898665"
+      ]
+    },
+    {
+      "action.type": [
+        "onsite_conversion"
+      ],
+      "conversion_id": [
+        "9556476904453623"
+      ]
+    },
+    {
+      "action.type": [
+        "onsite_conversion"
+      ]
+    },
+    {
+      "action.type": [
+        "post_engagement"
+      ],
+      "page": [
+        "503918629684295"
+      ],
+      "post": [
+        "1582015930627874"
+      ]
+    },
+    {
+      "action.type": [
+        "post_interaction_gross"
+      ],
+      "page": [
+        "503918629684295"
+      ],
+      "post": [
+        "1582015930627874"
+      ]
+    },
+    {
+      "action.type": [
+        "link_click"
+      ],
+      "post": [
+        "1582015930627874"
+      ],
+      "post.wall": [
+        "503918629684295"
+      ]
+    }
+  ],
+  "updated_time": "2026-11-20T12:41:57-0800"
+}

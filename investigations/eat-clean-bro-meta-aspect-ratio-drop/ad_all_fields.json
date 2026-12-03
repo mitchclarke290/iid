@@ -1,0 +1,105 @@
+{
+  "id": "52521174794038",
+  "name": "Multi-Image",
+  "account_id": "10100936830635952",
+  "ad_active_time": "0",
+  "adset_id": "52520945031638",
+  "campaign_id": "52520945041638",
+  "configured_status": "ACTIVE",
+  "created_time": "2026-11-20T12:14:44-0800",
+  "creative": {
+    "id": "2055135131861559"
+  },
+  "demolink_hash": "AQJ-SqmsuE_vGbuyWCh38ok3gFE",
+  "display_sequence": 0,
+  "effective_status": "CAMPAIGN_PAUSED",
+  "last_updated_by_app_id": "119211728144504",
+  "preview_shareable_link": "https://fb.me/2I78vjPUHIz8gG3",
+  "source_ad": {
+    "id": "52520945816238"
+  },
+  "source_ad_id": "52520945816238",
+  "status": "ACTIVE",
+  "tracking_specs": [
+    {
+      "action.type": [
+        "offsite_conversion"
+      ],
+      "fb_pixel": [
+        "562682097266394"
+      ]
+    },
+    {
+      "action.type": [
+        "commerce_event"
+      ],
+      "page": [
+        "503918629684295"
+      ]
+    },
+    {
+      "action.type": [
+        "onsite_conversion"
+      ],
+      "conversion_id": [
+        "6481958571912014",
+        "9848909215236359",
+        "9863175400448261",
+        "9941487715899530",
+        "10079126682172445",
+        "23902638056089748",
+        "24092590183709665",
+        "24376838508569224",
+        "30187388507576589",
+        "30463838979898665"
+      ]
+    },
+    {
+      "action.type": [
+        "onsite_conversion"
+      ],
+      "conversion_id": [
+        "9556476904453623"
+      ]
+    },
+    {
+      "action.type": [
+        "onsite_conversion"
+      ]
+    },
+    {
+      "action.type": [
+        "post_engagement"
+      ],
+      "page": [
+        "503918629684295"
+      ],
+      "post": [
+        "1582015930627874"
+      ]
+    },
+    {
+      "action.type": [
+        "post_interaction_gross"
+      ],
+      "page": [
+        "503918629684295"
+      ],
+      "post": [
+        "1582015930627874"
+      ]
+    },
+    {
+      "action.type": [
+        "link_click"
+      ],
+      "post": [
+        "1582015930627874"
+      ],
+      "post.wall": [
+        "503918629684295"
+      ]
+    }
+  ],
+  "updated_time": "2026-11-20T12:41:57-0800"
+}

@@ -1,0 +1,418 @@
+{
+  "id": "52521174794038",
+  "name": "Multi-Image",
+  "account_id": "10100936830635952",
+  "campaign_id": "52520945041638",
+  "adset_id": "52520945031638",
+  "status": "ACTIVE",
+  "effective_status": "CAMPAIGN_PAUSED",
+  "configured_status": "ACTIVE",
+  "created_time": "2026-11-20T12:14:44-0800",
+  "updated_time": "2026-11-20T12:41:57-0800",
+  "tracking_specs": [
+    {
+      "action.type": [
+        "offsite_conversion"
+      ],
+      "fb_pixel": [
+        "562682097266394"
+      ]
+    },
+    {
+      "action.type": [
+        "commerce_event"
+      ],
+      "page": [
+        "503918629684295"
+      ]
+    },
+    {
+      "action.type": [
+        "onsite_conversion"
+      ],
+      "conversion_id": [
+        "6481958571912014",
+        "9848909215236359",
+        "9863175400448261",
+        "9941487715899530",
+        "10079126682172445",
+        "23902638056089748",
+        "24092590183709665",
+        "24376838508569224",
+        "30187388507576589",
+        "30463838979898665"
+      ]
+    },
+    {
+      "action.type": [
+        "onsite_conversion"
+      ],
+      "conversion_id": [
+        "9556476904453623"
+      ]
+    },
+    {
+      "action.type": [
+        "onsite_conversion"
+      ]
+    },
+    {
+      "action.type": [
+        "post_engagement"
+      ],
+      "page": [
+        "503918629684295"
+      ],
+      "post": [
+        "1582015930627874"
+      ]
+    },
+    {
+      "action.type": [
+        "post_interaction_gross"
+      ],
+      "page": [
+        "503918629684295"
+      ],
+      "post": [
+        "1582015930627874"
+      ]
+    },
+    {
+      "action.type": [
+        "link_click"
+      ],
+      "post": [
+        "1582015930627874"
+      ],
+      "post.wall": [
+        "503918629684295"
+      ]
+    }
+  ],
+  "source_ad_id": "52520945816238",
+  "creative": {
+    "id": "2055135131861559",
+    "name": "Start With The Best Sellers 2026-11-20-2577c8bcf9e887d05c19c50c28976b1f",
+    "title": "Start With The Best Sellers",
+    "body": "Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30% off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal.",
+    "object_type": "SHARE",
+    "status": "ACTIVE",
+    "asset_feed_spec": {
+      "bodies": [
+        {
+          "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30% off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal."
+        },
+        {
+          "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+        },
+        {
+          "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+        },
+        {
+          "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers and take 30% off as a new customer with code COVEREDBYBRO."
+        },
+        {
+          "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "New customers save 30% with code COVEREDBYBRO"
+        }
+      ],
+      "titles": [
+        {
+          "text": "Start With The Best Sellers"
+        },
+        {
+          "text": "30% Off Your First Order"
+        },
+        {
+          "text": "Try Chicken Parm Tonight"
+        },
+        {
+          "text": "Fresh, Never-Frozen Meals"
+        },
+        {
+          "text": "Discover Bro-BQ Flavor"
+        }
+      ],
+      "optimization_type": "DEGREES_OF_FREEDOM"
+    },
+    "object_story_spec": {
+      "page_id": "503918629684295",
+      "instagram_user_id": "17841400823656381",
+      "link_data": {
+        "link": "https://eatcleanbro.com/collections/best-sellers",
+        "caption": "eatcleanbro.com",
+        "image_hash": "67447ce3dd996ed3f5723ba418dc8198",
+        "call_to_action": {
+          "type": "SHOP_NOW"
+        }
+      }
+    },
+    "degrees_of_freedom_spec": {
+      "creative_features_spec": {
+        "adapt_to_placement": {
+          "enroll_status": "OPT_OUT"
+        },
+        "add_text_overlay": {
+          "enroll_status": "OPT_OUT"
+        },
+        "ads_with_benefits": {
+          "enroll_status": "OPT_OUT"
+        },
+        "advantage_plus_creative": {
+          "enroll_status": "OPT_OUT"
+        },
+        "app_highlights": {
+          "enroll_status": "OPT_OUT"
+        },
+        "audio": {
+          "enroll_status": "OPT_OUT"
+        },
+        "auto_promotion_tag": {
+          "enroll_status": "OPT_OUT"
+        },
+        "biz_ai": {
+          "enroll_status": "OPT_OUT"
+        },
+        "carousel_to_video": {
+          "enroll_status": "OPT_OUT"
+        },
+        "catalog_feed_tag": {
+          "enroll_status": "OPT_OUT"
+        },
+        "creative_stickers": {
+          "enroll_status": "OPT_OUT"
+        },
+        "customize_product_recommendation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "cv_transformation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "description_automation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "dha_optimization": {
+          "enroll_status": "OPT_OUT"
+        },
+        "dynamic_cta_text": {
+          "enroll_status": "OPT_OUT"
+        },
+        "dynamic_partner_content": {
+          "enroll_status": "OPT_OUT"
+        },
+        "enable_ncs_testimonials": {
+          "enroll_status": "OPT_OUT"
+        },
+        "enhance_cta": {
+          "enroll_status": "OPT_OUT"
+        },
+        "fb_feed_tag": {
+          "enroll_status": "OPT_OUT"
+        },
+        "fb_reels_tag": {
+          "enroll_status": "OPT_OUT"
+        },
+        "fb_story_tag": {
+          "enroll_status": "OPT_OUT"
+        },
+        "feed_caption_optimization": {
+          "enroll_status": "OPT_OUT"
+        },
+        "generate_cta": {
+          "enroll_status": "OPT_OUT"
+        },
+        "hide_price": {
+          "enroll_status": "OPT_OUT"
+        },
+        "hyperlink_formatting": {
+          "enroll_status": "OPT_OUT"
+        },
+        "ig_feed_tag": {
+          "enroll_status": "OPT_OUT"
+        },
+        "ig_glados_feed": {
+          "enroll_status": "OPT_OUT"
+        },
+        "ig_reels_tag": {
+          "enroll_status": "OPT_OUT"
+        },
+        "ig_stream_tag": {
+          "enroll_status": "OPT_OUT"
+        },
+        "ig_video_native_subtitle": {
+          "enroll_status": "OPT_OUT"
+        },
+        "image_animation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "image_auto_crop": {
+          "enroll_status": "OPT_OUT"
+        },
+        "image_background_gen": {
+          "enroll_status": "OPT_OUT"
+        },
+        "image_banner": {
+          "enroll_status": "OPT_OUT"
+        },
+        "image_brightness_and_contrast": {
+          "enroll_status": "OPT_OUT"
+        },
+        "image_end_card": {
+          "enroll_status": "OPT_OUT"
+        },
+        "image_enhancement": {
+          "enroll_status": "OPT_OUT"
+        },
+        "image_templates": {
+          "enroll_status": "OPT_OUT"
+        },
+        "image_text_translation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "image_touchups": {
+          "enroll_status": "OPT_OUT"
+        },
+        "image_uncrop": {
+          "enroll_status": "OPT_OUT"
+        },
+        "inline_comment": {
+          "enroll_status": "OPT_OUT"
+        },
+        "local_store_extension": {
+          "enroll_status": "OPT_OUT"
+        },
+        "media_liquidity_animated_image": {
+          "enroll_status": "OPT_OUT"
+        },
+        "media_order": {
+          "enroll_status": "OPT_OUT"
+        },
+        "media_type_automation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "multi_creative_post_carousel": {
+          "enroll_status": "OPT_OUT"
+        },
+        "multi_photo_to_video": {
+          "enroll_status": "OPT_OUT"
+        },
+        "music_generation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "pac_genai_recomposition": {
+          "enroll_status": "OPT_OUT"
+        },
+        "pac_recomposition": {
+          "enroll_status": "OPT_OUT"
+        },
+        "pac_relaxation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "product_browsing": {
+          "enroll_status": "OPT_OUT"
+        },
+        "product_extensions": {
+          "enroll_status": "OPT_OUT"
+        },
+        "product_metadata_automation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "product_tags": {
+          "enroll_status": "OPT_OUT"
+        },
+        "profile_card": {
+          "enroll_status": "OPT_OUT"
+        },
+        "profile_extension": {
+          "enroll_status": "OPT_OUT"
+        },
+        "replace_media_text": {
+          "enroll_status": "OPT_OUT"
+        },
+        "reveal_details_over_time": {
+          "enroll_status": "OPT_OUT"
+        },
+        "show_destination_blurbs": {
+          "enroll_status": "OPT_OUT"
+        },
+        "show_summary": {
+          "enroll_status": "OPT_OUT"
+        },
+        "site_extensions": {
+          "enroll_status": "OPT_OUT"
+        },
+        "standard_enhancements": {
+          "enroll_status": "OPT_OUT"
+        },
+        "standard_enhancements_catalog": {
+          "enroll_status": "OPT_OUT"
+        },
+        "text_extraction_for_headline": {
+          "enroll_status": "OPT_OUT"
+        },
+        "text_extraction_for_tap_target": {
+          "enroll_status": "OPT_OUT"
+        },
+        "text_formatting_optimization": {
+          "enroll_status": "OPT_OUT"
+        },
+        "text_generation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "text_optimizations": {
+          "enroll_status": "OPT_OUT"
+        },
+        "text_overlay_translation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "text_translation": {
+          "enroll_status": "OPT_OUT"
+        },
+        "translate_voiceover": {
+          "enroll_status": "OPT_OUT"
+        },
+        "video_auto_crop": {
+          "enroll_status": "OPT_OUT"
+        },
+        "video_filtering": {
+          "enroll_status": "OPT_IN"
+        },
+        "video_highlight": {
+          "enroll_status": "OPT_OUT"
+        },
+        "video_highlights": {
+          "enroll_status": "OPT_OUT"
+        },
+        "video_to_image": {
+          "enroll_status": "OPT_OUT"
+        },
+        "video_uncrop": {
+          "enroll_status": "OPT_OUT"
+        },
+        "video_uncrop_9x16_to_9x18": {
+          "enroll_status": "OPT_OUT"
+        },
+        "video_voiceover": {
+          "enroll_status": "OPT_OUT"
+        },
+        "wa_mm_image_filtering": {
+          "enroll_status": "OPT_OUT"
+        },
+        "wa_mm_text_truncation_length": {
+          "enroll_status": "OPT_OUT"
+        }
+      }
+    },
+    "effective_object_story_id": "503918629684295_1582015930627874",
+    "image_hash": "67447ce3dd996ed3f5723ba418dc8198",
+    "image_url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/920377689_10168686657642580_12152317318280916_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=ff4730&_nc_ohc=W9eS1ln_bDoQ7kNvwHqgtj_&_nc_oc=AdqZibXFBB2kv5bog3iv82IDlnTziCB9xCXSojzgVAlDEY4hnYJBIiN4SIzV20hTOZwErKOvUFHAzmB86gD5VIF3&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=RZrpLnpA3zVHlmj-KwyudA&_nc_tpa=Q5bMBQL0829JCy57YaD43k_83gvzQk4Gmc0jTHwc95ytpf6JwPzTBOjmnPTV7paqBF1yohRT3roq4LYT9A&oh=00_AQS_h8M7WaSwwzbJM-pQHVgMRzeRKBkEr6EMJWyv9EKsJg&oe=6B069959",
+    "thumbnail_url": "https://external-mia3-3.xx.fbcdn.net/emg1/v/t13/2850825779745941915?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKS00q60bjO1GVW6TdUsEwXG22hcFTZzjUp9-qV1MkivEBVb23jxVGGbwye56weriggRi73o22Unvdx1zS0QX4Hj2wZ5FOQa7_hdjEtq6smhYOQqGF--W0veknBZkdgJ_042ws2JDuVRWBcjIXPf6_8&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-mia3-3.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=RZrpLnpA3zVHlmj-KwyudA&edm=AAwGEdEEAAAA&_nc_map=urlgen_bucketless&_nc_zt=3&_nc_tpa=Q5bMBQKeMgHt0_ISUWy3oJGIlwLlEmfAeu5Jr3Ed8fcrFFX9C-QS21MmiDctSqu1CVItM5TftgTyJ0DsDg&oh=06_Q3_FAdASCgX6FF922CVVENlukGJTNkuLSvljiyNsx9fsvrqE&oe=6B02A9D3",
+    "authorization_category": "NONE",
+    "use_page_actor_override": false
+  }
+}

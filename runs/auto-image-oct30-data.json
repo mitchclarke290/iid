@@ -1,0 +1,502 @@
+{
+  "daily": [
+    {
+      "date": "2026-10-10",
+      "cost": 1370.2,
+      "impressions": 31174,
+      "clicks": 266,
+      "conversions": 49.5,
+      "cpa": 27.68,
+      "ctr": 0.85,
+      "cpc": 5.15
+    },
+    {
+      "date": "2026-10-11",
+      "cost": 946.53,
+      "impressions": 32770,
+      "clicks": 141,
+      "conversions": 13.67,
+      "cpa": 69.26,
+      "ctr": 0.43,
+      "cpc": 6.71
+    },
+    {
+      "date": "2026-10-12",
+      "cost": 1976.67,
+      "impressions": 24586,
+      "clicks": 218,
+      "conversions": 41.33,
+      "cpa": 47.82,
+      "ctr": 0.89,
+      "cpc": 9.07
+    },
+    {
+      "date": "2026-10-13",
+      "cost": 1218.17,
+      "impressions": 32405,
+      "clicks": 218,
+      "conversions": 105.0,
+      "cpa": 11.6,
+      "ctr": 0.67,
+      "cpc": 5.59
+    },
+    {
+      "date": "2026-10-14",
+      "cost": 1624.48,
+      "impressions": 32397,
+      "clicks": 224,
+      "conversions": 40.0,
+      "cpa": 40.61,
+      "ctr": 0.69,
+      "cpc": 7.25
+    },
+    {
+      "date": "2026-10-15",
+      "cost": 1585.77,
+      "impressions": 31634,
+      "clicks": 231,
+      "conversions": 53.0,
+      "cpa": 29.92,
+      "ctr": 0.73,
+      "cpc": 6.86
+    },
+    {
+      "date": "2026-10-16",
+      "cost": 1645.34,
+      "impressions": 37786,
+      "clicks": 222,
+      "conversions": 83.66,
+      "cpa": 19.67,
+      "ctr": 0.59,
+      "cpc": 7.41
+    },
+    {
+      "date": "2026-10-17",
+      "cost": 1343.87,
+      "impressions": 33833,
+      "clicks": 243,
+      "conversions": 35.33,
+      "cpa": 38.04,
+      "ctr": 0.72,
+      "cpc": 5.53
+    },
+    {
+      "date": "2026-10-18",
+      "cost": 822.69,
+      "impressions": 41010,
+      "clicks": 139,
+      "conversions": 15.0,
+      "cpa": 54.85,
+      "ctr": 0.34,
+      "cpc": 5.92
+    },
+    {
+      "date": "2026-10-19",
+      "cost": 2099.93,
+      "impressions": 28918,
+      "clicks": 349,
+      "conversions": 53.67,
+      "cpa": 39.13,
+      "ctr": 1.21,
+      "cpc": 6.02
+    },
+    {
+      "date": "2026-10-20",
+      "cost": 1767.32,
+      "impressions": 32688,
+      "clicks": 318,
+      "conversions": 69.0,
+      "cpa": 25.61,
+      "ctr": 0.97,
+      "cpc": 5.56
+    },
+    {
+      "date": "2026-10-21",
+      "cost": 1501.78,
+      "impressions": 40314,
+      "clicks": 226,
+      "conversions": 74.33,
+      "cpa": 20.2,
+      "ctr": 0.56,
+      "cpc": 6.65
+    },
+    {
+      "date": "2026-10-22",
+      "cost": 1443.83,
+      "impressions": 35245,
+      "clicks": 270,
+      "conversions": 102.0,
+      "cpa": 14.16,
+      "ctr": 0.77,
+      "cpc": 5.35
+    },
+    {
+      "date": "2026-10-23",
+      "cost": 1274.53,
+      "impressions": 42805,
+      "clicks": 280,
+      "conversions": 37.0,
+      "cpa": 34.45,
+      "ctr": 0.65,
+      "cpc": 4.55
+    },
+    {
+      "date": "2026-10-24",
+      "cost": 1461.46,
+      "impressions": 43713,
+      "clicks": 345,
+      "conversions": 43.0,
+      "cpa": 33.99,
+      "ctr": 0.79,
+      "cpc": 4.24
+    },
+    {
+      "date": "2026-10-25",
+      "cost": 681.87,
+      "impressions": 42739,
+      "clicks": 134,
+      "conversions": 44.0,
+      "cpa": 15.5,
+      "ctr": 0.31,
+      "cpc": 5.09
+    },
+    {
+      "date": "2026-10-26",
+      "cost": 1857.46,
+      "impressions": 31698,
+      "clicks": 291,
+      "conversions": 65.0,
+      "cpa": 28.58,
+      "ctr": 0.92,
+      "cpc": 6.38
+    },
+    {
+      "date": "2026-10-27",
+      "cost": 1805.71,
+      "impressions": 33955,
+      "clicks": 264,
+      "conversions": 38.0,
+      "cpa": 47.52,
+      "ctr": 0.78,
+      "cpc": 6.84
+    },
+    {
+      "date": "2026-10-28",
+      "cost": 1419.43,
+      "impressions": 37968,
+      "clicks": 238,
+      "conversions": 37.01,
+      "cpa": 38.36,
+      "ctr": 0.63,
+      "cpc": 5.96
+    },
+    {
+      "date": "2026-10-29",
+      "cost": 1169.15,
+      "impressions": 30967,
+      "clicks": 206,
+      "conversions": 29.0,
+      "cpa": 40.32,
+      "ctr": 0.67,
+      "cpc": 5.68
+    },
+    {
+      "date": "2026-10-30",
+      "cost": 813.66,
+      "impressions": 13498,
+      "clicks": 149,
+      "conversions": 8.0,
+      "cpa": 101.66,
+      "ctr": 1.1,
+      "cpc": 5.46
+    },
+    {
+      "date": "2026-10-31",
+      "cost": 952.63,
+      "impressions": 18079,
+      "clicks": 235,
+      "conversions": 6.0,
+      "cpa": 158.77,
+      "ctr": 1.3,
+      "cpc": 4.05
+    },
+    {
+      "date": "2026-11-01",
+      "cost": 1026.77,
+      "impressions": 16653,
+      "clicks": 140,
+      "conversions": 2.74,
+      "cpa": 374.12,
+      "ctr": 0.84,
+      "cpc": 7.33
+    },
+    {
+      "date": "2026-11-02",
+      "cost": 1911.8,
+      "impressions": 20447,
+      "clicks": 204,
+      "conversions": 17.26,
+      "cpa": 110.77,
+      "ctr": 1.0,
+      "cpc": 9.37
+    },
+    {
+      "date": "2026-11-03",
+      "cost": 1305.52,
+      "impressions": 18276,
+      "clicks": 141,
+      "conversions": 16.0,
+      "cpa": 81.6,
+      "ctr": 0.77,
+      "cpc": 9.26
+    },
+    {
+      "date": "2026-11-04",
+      "cost": 1522.17,
+      "impressions": 15273,
+      "clicks": 185,
+      "conversions": 9.0,
+      "cpa": 169.13,
+      "ctr": 1.21,
+      "cpc": 8.23
+    },
+    {
+      "date": "2026-11-05",
+      "cost": 1696.0,
+      "impressions": 24486,
+      "clicks": 193,
+      "conversions": 15.0,
+      "cpa": 113.06,
+      "ctr": 0.79,
+      "cpc": 8.79
+    },
+    {
+      "date": "2026-11-06",
+      "cost": 1752.27,
+      "impressions": 16934,
+      "clicks": 165,
+      "conversions": 16.0,
+      "cpa": 109.52,
+      "ctr": 0.97,
+      "cpc": 10.62
+    },
+    {
+      "date": "2026-11-07",
+      "cost": 1515.56,
+      "impressions": 25746,
+      "clicks": 223,
+      "conversions": 10.0,
+      "cpa": 151.53,
+      "ctr": 0.87,
+      "cpc": 6.8
+    },
+    {
+      "date": "2026-11-08",
+      "cost": 1375.53,
+      "impressions": 25279,
+      "clicks": 192,
+      "conversions": 4.0,
+      "cpa": 343.88,
+      "ctr": 0.76,
+      "cpc": 7.16
+    },
+    {
+      "date": "2026-11-09",
+      "cost": 2121.7,
+      "impressions": 13464,
+      "clicks": 152,
+      "conversions": 16.0,
+      "cpa": 132.61,
+      "ctr": 1.13,
+      "cpc": 13.96
+    },
+    {
+      "date": "2026-11-10",
+      "cost": 1293.43,
+      "impressions": 13412,
+      "clicks": 132,
+      "conversions": 13.0,
+      "cpa": 99.5,
+      "ctr": 0.98,
+      "cpc": 9.8
+    },
+    {
+      "date": "2026-11-11",
+      "cost": 1497.9,
+      "impressions": 14552,
+      "clicks": 171,
+      "conversions": 11.0,
+      "cpa": 136.19,
+      "ctr": 1.18,
+      "cpc": 8.76
+    },
+    {
+      "date": "2026-11-12",
+      "cost": 1443.72,
+      "impressions": 16232,
+      "clicks": 164,
+      "conversions": 11.0,
+      "cpa": 131.25,
+      "ctr": 1.01,
+      "cpc": 8.8
+    },
+    {
+      "date": "2026-11-13",
+      "cost": 1494.55,
+      "impressions": 16195,
+      "clicks": 162,
+      "conversions": 8.0,
+      "cpa": 186.89,
+      "ctr": 1.0,
+      "cpc": 9.23
+    },
+    {
+      "date": "2026-11-14",
+      "cost": 2016.42,
+      "impressions": 20376,
+      "clicks": 269,
+      "conversions": 15.0,
+      "cpa": 134.43,
+      "ctr": 1.32,
+      "cpc": 7.5
+    },
+    {
+      "date": "2026-11-15",
+      "cost": 1632.32,
+      "impressions": 17134,
+      "clicks": 234,
+      "conversions": 13.33,
+      "cpa": 122.46,
+      "ctr": 1.37,
+      "cpc": 6.98
+    },
+    {
+      "date": "2026-11-16",
+      "cost": 2059.24,
+      "impressions": 18827,
+      "clicks": 253,
+      "conversions": 19.66,
+      "cpa": 104.74,
+      "ctr": 1.34,
+      "cpc": 8.14
+    },
+    {
+      "date": "2026-11-17",
+      "cost": 1835.89,
+      "impressions": 13932,
+      "clicks": 195,
+      "conversions": 17.0,
+      "cpa": 108.02,
+      "ctr": 1.4,
+      "cpc": 9.41
+    }
+  ],
+  "bidding_strategies": {
+    "MAXIMIZE_CONVERSIONS": 37,
+    "MANUAL_CPM": 3
+  },
+  "conversions_breakdown": {
+    "2026-10-25": {
+      "AS | Request quote | PPF | EH": 2.0,
+      "Calls from ads": 2.0,
+      "MT | Multi Location Quote": 1.0,
+      "MT | Request quote | Car Audio | All": 1.0,
+      "MT | Website Quote Tag": 13.0,
+      "MT | Wheels and Tires Quote": 1.0,
+      "Store visits": 24.0
+    },
+    "2026-10-26": {
+      "Calls from ads": 12.0,
+      "MT | Calls From Ad Extensions": 6.998885,
+      "MT | Ceramic Coating Quote": 1.0,
+      "MT | Detailing Quote": 2.0,
+      "MT | Remote Start": 2.0,
+      "MT | Request quote | Car Audio | All": 1.0,
+      "MT | Website Quote Tag": 3.0,
+      "Store visits": 35.0,
+      "local_services_phone_lead": 2.0
+    },
+    "2026-10-27": {
+      "Calls from ads": 10.999652,
+      "MT | Calls From Ad Extensions": 3.99915,
+      "MT | PPF Quote": 1.0,
+      "MT | Website Quote Tag": 4.0,
+      "Store visits": 17.0,
+      "local_services_phone_lead": 1.0
+    },
+    "2026-10-28": {
+      "AS | Click to call": 1.0,
+      "Calls from ads": 16.999466,
+      "MT | Calls From Ad Extensions": 8.005729,
+      "MT | Detailing Quote": 1.0,
+      "MT | Website Quote Tag": 6.0,
+      "MT | Wheels and Tires Quote": 1.0,
+      "local_services_phone_lead": 3.0
+    },
+    "2026-10-29": {
+      "Calls from ads": 9.998236,
+      "MT | Calls From Ad Extensions": 3.0,
+      "MT | Detailing Quote": 1.0,
+      "MT | Remote Start": 3.0,
+      "MT | Website Quote Tag": 9.0,
+      "local_services_phone_lead": 3.0
+    },
+    "2026-10-30": {
+      "MT | Calls From Ad Extensions": 1.000763,
+      "MT | Multi Location Quote": 1.0,
+      "MT | Request quote | Car Audio | All": 1.0,
+      "MT | Wheels and Tires Quote": 1.0,
+      "local_services_phone_lead": 4.0
+    },
+    "2026-10-31": {
+      "Calls from ads": 2.0,
+      "MT | Multi Location Quote": 1.0,
+      "local_services_phone_lead": 3.0
+    },
+    "2026-11-01": {
+      "MT | Multi Location Quote": 1.0,
+      "MT | Website Quote Tag": 1.0,
+      "MT | Wheels and Tires Quote": 0.743482
+    },
+    "2026-11-02": {
+      "Calls from ads": 5.998956,
+      "MT | Calls From Ad Extensions": 2.0,
+      "MT | Detailing Quote": 2.0,
+      "MT | Request quote | Car Audio | All": 3.0,
+      "MT | Wheels and Tires Quote": 0.256518,
+      "local_services_phone_lead": 4.0
+    },
+    "2026-11-03": {
+      "AS | Request quote | Wheels | EH": 2.0,
+      "Calls from ads": 5.0,
+      "MT | Multi Location Quote": 1.0,
+      "MT | Request quote | Car Audio | All": 1.0,
+      "MT | Tint PM East": 1.0,
+      "MT | Website Quote Tag": 4.0,
+      "local_services_phone_lead": 2.0
+    },
+    "2026-11-04": {
+      "AS | Request quote | Tint | EH": 1.0,
+      "AS | Request quote | Truck Acc | EH": 1.0,
+      "AS | Request quote | Wheels | EH": 1.0,
+      "Calls from ads": 2.0,
+      "MT | Request quote | Car Audio | All": 1.0,
+      "MT | Website Quote Tag": 2.0,
+      "local_services_phone_lead": 1.0
+    },
+    "2026-11-05": {
+      "AS | Request quote | Wheels | EH": 1.0,
+      "Calls from ads": 6.0,
+      "MT | Calls From Ad Extensions": 6.000411,
+      "MT | PPF Quote": 1.0,
+      "local_services_phone_lead": 1.0
+    },
+    "2026-11-06": {
+      "Calls from ads": 3.0,
+      "MT | Calls From Ad Extensions": 6.0,
+      "MT | Detailing Quote": 2.0,
+      "MT | Website Quote Tag": 3.0,
+      "local_services_phone_lead": 2.0
+    }
+  }
+}

@@ -1,0 +1,1673 @@
+{
+  "campaign": {
+    "id": "52520945041638",
+    "name": "AS | ECB | Meta | Purchase | Busy Season - Copy",
+    "status": "PAUSED",
+    "effective_status": "PAUSED",
+    "objective": "OUTCOME_SALES",
+    "buying_type": "AUCTION",
+    "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+    "special_ad_categories": [],
+    "smart_promotion_type": "GUIDED_CREATION"
+  },
+  "adset": {
+    "id": "52520945031638",
+    "name": "1. High-Protein Achievers (Interests)",
+    "status": "ACTIVE",
+    "effective_status": "CAMPAIGN_PAUSED",
+    "optimization_goal": "OFFSITE_CONVERSIONS",
+    "billing_event": "IMPRESSIONS",
+    "targeting": {
+      "age_max": 54,
+      "age_min": 25,
+      "excluded_custom_audiences": [
+        {
+          "id": "6550006205034",
+          "name": "Purchase_14D_Pixel"
+        },
+        {
+          "id": "6550006214834",
+          "name": "Purchase_14D_Shopping"
+        },
+        {
+          "id": "6571211914834",
+          "name": "Shopify Audiences - Existing Customers Plus (Eat Clean Bro)"
+        }
+      ],
+      "flexible_spec": [
+        {
+          "interests": [
+            {
+              "id": "6002933862573",
+              "name": "Human nutrition"
+            },
+            {
+              "id": "6003277229371",
+              "name": "Physical fitness"
+            },
+            {
+              "id": "6003473077165",
+              "name": "Weight training"
+            },
+            {
+              "id": "6003648059946",
+              "name": "Bodybuilding"
+            }
+          ]
+        }
+      ],
+      "geo_locations": {
+        "regions": [
+          {
+            "key": "3849",
+            "name": "Connecticut",
+            "country": "US"
+          },
+          {
+            "key": "3852",
+            "name": "Florida",
+            "country": "US"
+          },
+          {
+            "key": "3853",
+            "name": "Georgia",
+            "country": "US"
+          },
+          {
+            "key": "3864",
+            "name": "Massachusetts",
+            "country": "US"
+          },
+          {
+            "key": "3873",
+            "name": "New Jersey",
+            "country": "US"
+          },
+          {
+            "key": "3875",
+            "name": "New York",
+            "country": "US"
+          },
+          {
+            "key": "3881",
+            "name": "Pennsylvania",
+            "country": "US"
+          }
+        ],
+        "location_types": [
+          "frequently_in",
+          "home",
+          "recent"
+        ]
+      },
+      "targeting_automation": {
+        "advantage_audience": 0,
+        "individual_setting": {
+          "geo": 1
+        }
+      },
+      "user_age_unknown": false,
+      "publisher_platforms": [
+        "facebook",
+        "instagram",
+        "whatsapp"
+      ],
+      "facebook_positions": [
+        "story",
+        "facebook_reels"
+      ],
+      "instagram_positions": [
+        "story",
+        "reels"
+      ],
+      "device_platforms": [
+        "mobile",
+        "desktop"
+      ],
+      "whatsapp_positions": [
+        "status"
+      ]
+    },
+    "is_dynamic_creative": false,
+    "promoted_object": {
+      "pixel_id": "562682097266394",
+      "custom_event_type": "PURCHASE",
+      "smart_pse_enabled": false
+    },
+    "destination_type": "WEBSITE",
+    "attribution_spec": [
+      {
+        "event_type": "CLICK_THROUGH",
+        "window_days": 7
+      }
+    ]
+  },
+  "sibling_ads": {
+    "data": [
+      {
+        "id": "52521186521238",
+        "name": "Multi-Image - Copy",
+        "status": "ACTIVE",
+        "effective_status": "CAMPAIGN_PAUSED",
+        "creative": {
+          "id": "1102672779440831",
+          "name": "Start With The Best Sellers 2026-11-20-fe7351045273515ca1b92d06ad48fec1",
+          "asset_feed_spec": {
+            "bodies": [
+              {
+                "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30% off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal."
+              },
+              {
+                "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+              },
+              {
+                "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+              },
+              {
+                "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers and take 30% off as a new customer with code COVEREDBYBRO."
+              },
+              {
+                "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "New customers save 30% with code COVEREDBYBRO"
+              }
+            ],
+            "titles": [
+              {
+                "text": "Start With The Best Sellers"
+              },
+              {
+                "text": "30% Off Your First Order"
+              },
+              {
+                "text": "Try Chicken Parm Tonight"
+              },
+              {
+                "text": "Fresh, Never-Frozen Meals"
+              },
+              {
+                "text": "Discover Bro-BQ Flavor"
+              }
+            ],
+            "optimization_type": "DEGREES_OF_FREEDOM"
+          }
+        }
+      },
+      {
+        "id": "52521174794038",
+        "name": "Multi-Image",
+        "status": "ACTIVE",
+        "effective_status": "CAMPAIGN_PAUSED",
+        "creative": {
+          "id": "2055135131861559",
+          "name": "Start With The Best Sellers 2026-11-20-2577c8bcf9e887d05c19c50c28976b1f",
+          "asset_feed_spec": {
+            "bodies": [
+              {
+                "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30% off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal."
+              },
+              {
+                "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+              },
+              {
+                "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+              },
+              {
+                "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers and take 30% off as a new customer with code COVEREDBYBRO."
+              },
+              {
+                "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "New customers save 30% with code COVEREDBYBRO"
+              }
+            ],
+            "titles": [
+              {
+                "text": "Start With The Best Sellers"
+              },
+              {
+                "text": "30% Off Your First Order"
+              },
+              {
+                "text": "Try Chicken Parm Tonight"
+              },
+              {
+                "text": "Fresh, Never-Frozen Meals"
+              },
+              {
+                "text": "Discover Bro-BQ Flavor"
+              }
+            ],
+            "optimization_type": "DEGREES_OF_FREEDOM"
+          }
+        }
+      },
+      {
+        "id": "52521180998838",
+        "name": "Multi-Video",
+        "status": "ACTIVE",
+        "effective_status": "CAMPAIGN_PAUSED",
+        "creative": {
+          "id": "1158502713198703",
+          "name": "Start With The Best 2026-11-20-2a2b38390f0b6cd929296474cb1db8ac",
+          "asset_feed_spec": {
+            "bodies": [
+              {
+                "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30% off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal."
+              },
+              {
+                "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+              },
+              {
+                "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+              },
+              {
+                "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers and take 30% off as a new customer with code COVEREDBYBRO."
+              },
+              {
+                "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "New customers save 30% with code COVEREDBYBRO"
+              }
+            ],
+            "titles": [
+              {
+                "text": "Start With The Best"
+              },
+              {
+                "text": "30% Off Your First Order"
+              },
+              {
+                "text": "Try Chicken Parm Tonight"
+              },
+              {
+                "text": "Fresh, Never-Frozen Meals"
+              },
+              {
+                "text": "Discover Bro-BQ Flavor"
+              }
+            ],
+            "optimization_type": "DEGREES_OF_FREEDOM",
+            "promotional_metadata": {
+              "allowed_coupon_code_sources": [
+                "AD_CREATIVE_PRIMARY_TEXT"
+              ],
+              "manual_coupon_codes": [
+                "COVEREDBYBRO"
+              ],
+              "product_catalog_id": "832563138035871"
+            }
+          }
+        }
+      },
+      {
+        "id": "52520945816038",
+        "name": "S - Copy 2",
+        "status": "ACTIVE",
+        "effective_status": "CAMPAIGN_PAUSED",
+        "creative": {
+          "id": "1766206294449258",
+          "name": "Start With The Best Sellers 2026-11-20-33434cb82de288eade9fd4b69f9a58c0",
+          "asset_feed_spec": {
+            "bodies": [
+              {
+                "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30% off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal."
+              },
+              {
+                "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+              },
+              {
+                "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+              },
+              {
+                "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers and take 30% off as a new customer with code COVEREDBYBRO."
+              },
+              {
+                "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "New customers save 30% with code COVEREDBYBRO"
+              }
+            ],
+            "titles": [
+              {
+                "text": "Start With The Best Sellers"
+              },
+              {
+                "text": "30% Off Your First Order"
+              },
+              {
+                "text": "Try Chicken Parm Tonight"
+              },
+              {
+                "text": "Fresh, Never-Frozen Meals"
+              },
+              {
+                "text": "Discover Bro-BQ Flavor"
+              }
+            ],
+            "optimization_type": "DEGREES_OF_FREEDOM"
+          }
+        }
+      },
+      {
+        "id": "52520945816238",
+        "name": "Ad 1-32 \u2014 5. Retargeting (Visitors, - Copy 4",
+        "status": "ACTIVE",
+        "effective_status": "CAMPAIGN_PAUSED",
+        "creative": {
+          "id": "1084685264597311",
+          "name": "Start With The Best Sellers 2026-11-20-009775ae6a04b4ddd9a5ff4b7f1e807e",
+          "asset_feed_spec": {
+            "bodies": [
+              {
+                "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30% off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal."
+              },
+              {
+                "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+              },
+              {
+                "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+              },
+              {
+                "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers and take 30% off as a new customer with code COVEREDBYBRO."
+              },
+              {
+                "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "New customers save 30% with code COVEREDBYBRO"
+              }
+            ],
+            "titles": [
+              {
+                "text": "Start With The Best Sellers"
+              },
+              {
+                "text": "30% Off Your First Order"
+              },
+              {
+                "text": "Try Chicken Parm Tonight"
+              },
+              {
+                "text": "Fresh, Never-Frozen Meals"
+              },
+              {
+                "text": "Discover Bro-BQ Flavor"
+              }
+            ],
+            "optimization_type": "DEGREES_OF_FREEDOM"
+          }
+        }
+      },
+      {
+        "id": "52520945816638",
+        "name": "Lemon - Copy 2",
+        "status": "ACTIVE",
+        "effective_status": "CAMPAIGN_PAUSED",
+        "creative": {
+          "id": "2236447787298686",
+          "name": "Start With The Best Sellers 2026-11-20-788681e4a42c9f680b36aeba01726f8a",
+          "asset_feed_spec": {
+            "bodies": [
+              {
+                "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30% off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal."
+              },
+              {
+                "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+              },
+              {
+                "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+              },
+              {
+                "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers and take 30% off as a new customer with code COVEREDBYBRO."
+              },
+              {
+                "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "New customers save 30% with code COVEREDBYBRO"
+              }
+            ],
+            "titles": [
+              {
+                "text": "Start With The Best Sellers"
+              },
+              {
+                "text": "30% Off Your First Order"
+              },
+              {
+                "text": "Try Chicken Parm Tonight"
+              },
+              {
+                "text": "Fresh, Never-Frozen Meals"
+              },
+              {
+                "text": "Discover Bro-BQ Flavor"
+              }
+            ],
+            "optimization_type": "DEGREES_OF_FREEDOM"
+          }
+        }
+      },
+      {
+        "id": "52520945816438",
+        "name": "K - Copy 2",
+        "status": "ACTIVE",
+        "effective_status": "CAMPAIGN_PAUSED",
+        "creative": {
+          "id": "1630434762196921",
+          "name": "Start With The Best Sellers 2026-11-20-871a7805541509a70c50be62e24f2d32",
+          "asset_feed_spec": {
+            "bodies": [
+              {
+                "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30% off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal."
+              },
+              {
+                "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+              },
+              {
+                "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+              },
+              {
+                "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers and take 30% off as a new customer with code COVEREDBYBRO."
+              },
+              {
+                "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+              }
+            ],
+            "descriptions": [
+              {
+                "text": "New customers save 30% with code COVEREDBYBRO"
+              }
+            ],
+            "titles": [
+              {
+                "text": "Start With The Best Sellers"
+              },
+              {
+                "text": "30% Off Your First Order"
+              },
+              {
+                "text": "Try Chicken Parm Tonight"
+              },
+              {
+                "text": "Fresh, Never-Frozen Meals"
+              },
+              {
+                "text": "Discover Bro-BQ Flavor"
+              }
+            ],
+            "optimization_type": "DEGREES_OF_FREEDOM"
+          }
+        }
+      }
+    ],
+    "paging": {
+      "cursors": {
+        "before": "QVFIVFExR2EwUV9aNGpUV3paX2VkUkYzYVktNXVXSW8xRHYxMkNlVkprRXJzZAjh5WGNWeXJ2T0o3ejJJVEQ3ZA250eHVhZAFZABMjZABR1JJcUNzcDhocGxmRmJn",
+        "after": "QVFIVDEzT3VnQVk3UDhueHVza3hVQjlCY0pJaVBSdjlQUzJhV0hFcHNaY05abzFSNGo2WU14T3FpM2l4TmVoLU5LWXZASSU1BcTVYeGswZA1VWSkticWs0eXp3"
+      }
+    }
+  },
+  "adimages_for_creative": {
+    "data": [
+      {
+        "hash": "67447ce3dd996ed3f5723ba418dc8198",
+        "name": "6.jpg_105",
+        "width": 1080,
+        "height": 1080,
+        "original_width": 1080,
+        "original_height": 1080,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/920377689_10168686657642580_12152317318280916_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=W9eS1ln_bDoQ7kNvwHqgtj_&_nc_oc=AdqZibXFBB2kv5bog3iv82IDlnTziCB9xCXSojzgVAlDEY4hnYJBIiN4SIzV20hTOZwErKOvUFHAzmB86gD5VIF3&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=dtZ_puAUhzNd4xEnh5uYrQ&_nc_tpa=Q5bMBQI5S9UJJjPAlN0PiQqToBzTu2lSTMwvAZlSpBm0Dm1ExXdyNhyFruMtEFY9ByIjcOAW0YnHaX2JZg&oh=00_AQSQx3ZJ7lYHvaqv-HBZax3CkkzzJ6KYPzX5EGARp0tJ9Q&oe=6B069959",
+        "permalink_url": "https://www.facebook.com/ads/image/?d=AQKCRZ29oAZrX6aDfjNkPi2MYYnLMB7PrOuq0qOI6O09f2AolIPRtSpHb9R21bcHHVoGent37uEMdNyxYe312SppEKN4noZ6jJ3TpQ6eNFmY3H0Aq5YmKd04P3NPcs1WojVrQrMpt3h5Zr4f0xPOE0s6",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:04:48-0800",
+        "updated_time": "2026-11-20T12:16:53-0800",
+        "id": "10100936830635952:67447ce3dd996ed3f5723ba418dc8198"
+      }
+    ],
+    "paging": {
+      "cursors": {
+        "before": "QVFIVE1walcwUGJSWXhtTngtRXVNcjZACQ1pLRDh6YjgyZAEZAHOEFLVmxUX1h0bnVVTnBZANm9BYTJmRndzWnJVZA29jNkZAvM0FhUmxPQnJkcE0zSFFTTktNSjV3",
+        "after": "QVFIVE1walcwUGJSWXhtTngtRXVNcjZACQ1pLRDh6YjgyZAEZAHOEFLVmxUX1h0bnVVTnBZANm9BYTJmRndzWnJVZA29jNkZAvM0FhUmxPQnJkcE0zSFFTTktNSjV3"
+      }
+    }
+  },
+  "recent_images_sample": {
+    "data": [
+      {
+        "hash": "88cdc898f6958bdca80b99bc2fe8fe13",
+        "name": "4.jpg",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia3-2.xx.fbcdn.net/v/t45.1600-4/918144037_10168686662557580_7761338320472580435_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=eYnPWTEfqccQ7kNvwHRIeO6&_nc_oc=AdoSdz8vxJRJLPkrFqgFEMIEeSmeYic2qDOeItJN5aQXLJ-WHtu6gG0Ek8ry_F5K80L5tuhPCKWI5gapVgJZxz4-&_nc_zt=1&_nc_ht=scontent-mia3-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJpUbzBxIIWKgvelDebCW3T0--vTzt5NGa7ssH4fxw3JpMZaEo5bO2gpdz006IvGkay_wfLJa4H3Q&oh=00_AQRIYccT3ptGII1-T03jZ_79SsFpX1vpiS_3wCFmiqrwAw&oe=6B066FFF",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:39-0800",
+        "id": "10100936830635952:88cdc898f6958bdca80b99bc2fe8fe13"
+      },
+      {
+        "hash": "668a6827570a6c963f2e3b3245f02910",
+        "name": "1.jpg",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia3-2.xx.fbcdn.net/v/t45.1600-4/919000470_10168686662527580_6762998257962479575_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=m8SUfncYO5wQ7kNvwHs1y2N&_nc_oc=Adq3VcyYoA9nYIe6LSontjVYTRqneLi17fsVdPuAUVxOGSrAwUN6l3YJnH3Ptk6J2aUrSyWdTh4gQO-mot05yKyM&_nc_zt=1&_nc_ht=scontent-mia3-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQLThZnG532RNOrvJn0V3WTx6WUXdoShfdVpkDM7F4aOqset9ryseohwS7hz1pB6kdGSmt6k5rsh5A&oh=00_AQQ1_AbVMu5I9V2m5u7KHg79fy9eCRvcFqDeOXviq3Lkgg&oe=6B067E6F",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:39-0800",
+        "id": "10100936830635952:668a6827570a6c963f2e3b3245f02910"
+      },
+      {
+        "hash": "f2fe1d58129abc2b274fed88e5d3cb7c",
+        "name": "10.jpg",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/921191600_10168686662542580_2819824182796675207_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=AgGYNIi0B1MQ7kNvwFoMlA6&_nc_oc=Ado-fsQ_yamJQ6KXN87UoIVLK7udHzbirLbUyugIGW4TeG1kRpmLQ8YsvLDTnGUiVHewKgct214Mnl70y9-KJ4YT&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQLMceicU8X-tGFuLo_8k6f99Ls0VweYN4bd8XwQrzdWD1Eot_ujcfSFVHdoCERs0PehQkY05EW1ug&oh=00_AQS0tI1z_HXSXfEqYFSWbUKYh_kkd9qAnIGjV_t64VVGGw&oe=6B0679BF",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:39-0800",
+        "id": "10100936830635952:f2fe1d58129abc2b274fed88e5d3cb7c"
+      },
+      {
+        "hash": "cefa549fcae251ed493e07370cec70c5",
+        "name": "6.jpg",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia3-3.xx.fbcdn.net/v/t45.1600-4/919307603_10168686662667580_1323473233418959909_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=83CC0_4NX7QQ7kNvwERLwAQ&_nc_oc=AdrQ9IHzHpmFFGPcqk7G0ywRRDw1GI9SkrzpxUMaKvaL3hUCO_06B1Pmy1vXnXdyTHXcRXn-h5y-v7NC0wWY9XC3&_nc_zt=1&_nc_ht=scontent-mia3-3.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQKxbBEpFBNfP3Er1XwugWBE6kHiSW6iq9loyr41-uPuzgfXT_P3Ub5xZ1fhzp4jvdKPJYpIBP31TA&oh=00_AQQBymVjpAHDmqkG1dwzOpNVFvif8XfYywRIDZgFAHORcQ&oe=6B06927C",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:39-0800",
+        "id": "10100936830635952:cefa549fcae251ed493e07370cec70c5"
+      },
+      {
+        "hash": "0ee5cdd2bb7880032c1083fd61361db8",
+        "name": "9.jpg",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/918427713_10168686662607580_7745344280481024599_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=KG7LP1qVl6oQ7kNvwE2uuUs&_nc_oc=AdrSxuzBeSsxkHgxWczLqHB2VpELbHmHCDYEw4ChYjJqOH6TVe8x2RMmJKVbrApf4vpIxhuuIYBAjhqgQm6HtOba&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQK_tfQ8hH5QRdksRy5Xo19CAtiToLgNQsuI5KVn7KI2kDOUXMHPbzu0C_-NMJyKEDCbkRsaOsIspw&oh=00_AQRRVI07u_3nxs9VL8ciVt8hFttioB2T4VosbQoAXuJupw&oe=6B0699CE",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:39-0800",
+        "id": "10100936830635952:0ee5cdd2bb7880032c1083fd61361db8"
+      },
+      {
+        "hash": "5376cd6d8fe146b69e9a511da5ba1fbf",
+        "name": "7.jpg",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/917079945_10168686662637580_1497521082901913429_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=OwDvOMKozH4Q7kNvwG-2fsL&_nc_oc=AdoIgph_B39HFN11zOpmeFfNj0mA4oDAPQerAbkgDVIjEa8ywpc8AOAMdgiK36CfPTQsTLWwMPscmsXripuiQ9qc&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJ4lORysrHSJ6zvuGVY0Hl8uBigCGnE6USc2dNPJDhwDq8z4cst9-8YBdTMeD6QzZjgdOc1E-CJYg&oh=00_AQSs329ZX43Dhj45R74YxJ8RvtMHssrBTYygJcJc3Xb6GA&oe=6B06864B",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:39-0800",
+        "id": "10100936830635952:5376cd6d8fe146b69e9a511da5ba1fbf"
+      },
+      {
+        "hash": "0d55ed7308dbf1b9976aeb070092803e",
+        "name": "2.jpg",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/918602480_10168686662652580_8626480760329081490_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=6qRPjt5v2FQQ7kNvwEcCfLu&_nc_oc=AdpdMZ2c2Ir4Uy3yZSoMBdfFIoMWKC4EuUQYw9pgW1sgwJh2Jg0yzAdzfOjIssPeYa-rn4Tt2nGZEj_2JRDkx6_2&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJswmv-eZyUO3uxu2TYfiTDY3XMP1xIW198HvkwvkMr4Pplf2bdx36wQJFIr7QCxjX_yU9TytwuCw&oh=00_AQQHG8zA6wzZjyV93Zn5NepBqgXJugk1xX9JbLoRVMtgfA&oe=6B0670F6",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:39-0800",
+        "id": "10100936830635952:0d55ed7308dbf1b9976aeb070092803e"
+      },
+      {
+        "hash": "c8c531ef369f5af3842a847e8bf8b10c",
+        "name": "3.jpg",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/917540107_10168686662582580_7458571454299005704_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=I95m2p5gg2AQ7kNvwHyoZxI&_nc_oc=AdpSyyvj-PqmAtkNTjLtkJu_05cqu8ybKKfHUaTI8F0AjEKTFJMMDZH8Y69cfa90rTPU5SYhfoJbelpn14wNP5U_&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJF-upI_CjuE4Yr4mfyWssb-MxdlYAz4ngHs1qaIGwmU-2_dzaP7rSZlxl3Cv6HM0KXaSlInteMQA&oh=00_AQTXpar4AFU5qH1eVcxqpvLuZAX6NslbctY9j_NFdWG5XA&oe=6B069EE7",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:39-0800",
+        "id": "10100936830635952:c8c531ef369f5af3842a847e8bf8b10c"
+      },
+      {
+        "hash": "4ac6b214b3a0ccd192682966dfac9c21",
+        "name": "8.jpg",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia3-2.xx.fbcdn.net/v/t45.1600-4/921127486_10168686662622580_5456846263541385858_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=ib86mlhJdowQ7kNvwGHw5Yo&_nc_oc=AdpVSkQxQUMJyAHyVSgy7cw-h3poI7BxZh_y-sIwJQlFmDhNPz-MrMP5GNlZCjCC09v5S5wtwETIiNsK4f8uQCxx&_nc_zt=1&_nc_ht=scontent-mia3-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQL4ZWzKpRIx-EB-Yl-GCyqyDUppn6bvcMlmZBWBOrXNk8eAvQPUDVN2K7HVkBLukXCODGDe7CdJ-g&oh=00_AQRRkQsv1eHhPY2Af7cQ4drnjJzNMqPuNcp1w4ucPqISjw&oe=6B068B34",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:39-0800",
+        "id": "10100936830635952:4ac6b214b3a0ccd192682966dfac9c21"
+      },
+      {
+        "hash": "f99b99d9ea0246018fdaf7ac17447ec8",
+        "name": "5.jpg",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia3-3.xx.fbcdn.net/v/t45.1600-4/917618971_10168686662587580_8439067661406869261_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=rOPEUuM35FgQ7kNvwEwSOrM&_nc_oc=AdpuWMJI-D7Uic0Xx1yK_hTFm2mdsyxenMiMNYWAkkAeO9CwH6kTVHNyrtS8qKXGsAgW6P69XnfT4SbOyjkbGOLH&_nc_zt=1&_nc_ht=scontent-mia3-3.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQL1tu3wQ0i2tNwiydMFyuvWNMHnvpKAJEl2FdRrWV0UVZjFTzpfp1rEwsRNttQa3DdThkYTIUYXhg&oh=00_AQQRL2dGB8nH6JGz_3_YISGH1_qdzM3P7Fj8f330UmurUA&oe=6B0677C7",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:39-0800",
+        "id": "10100936830635952:f99b99d9ea0246018fdaf7ac17447ec8"
+      },
+      {
+        "hash": "4ca496c88379f40448651403ba74a4b7",
+        "name": "4.jpg",
+        "width": 1200,
+        "height": 628,
+        "original_width": 1200,
+        "original_height": 628,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/918033725_10168686661032580_6498546561756351091_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=z6HUDbeH55EQ7kNvwGuXSF1&_nc_oc=AdqesVGd71Nlzz1vlMd1jXPhTiubbT5CZDaCd745iYYpJIoi8fn7KBvQHC6Zearib50W6M-Q-Dg2__kLHY_PjTQg&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQIzSRvGWt57tHPXn4mCXKbPtlcLlKRblSxx7JDHJuwpWj-hCwC8C4eB729QI-OC5NiyMCV063wFSw&oh=00_AQTrUTacZLigXPbXQIvsrI4CDuCR4Wtm7rY1Lg16mGTUUA&oe=6B068672",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:17-0800",
+        "id": "10100936830635952:4ca496c88379f40448651403ba74a4b7"
+      },
+      {
+        "hash": "f2f84d8d2c2638abb181dc0c22179fde",
+        "name": "2.jpg",
+        "width": 1200,
+        "height": 628,
+        "original_width": 1200,
+        "original_height": 628,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/918910223_10168686661057580_1053266003172155058_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=QTOpN7QCE-0Q7kNvwFE_yNh&_nc_oc=Ado6muuadnNlZl7YF6ibOrXEDh8egbNbVyKtHBonwiIlM3mPI3SVj9xmMJg6Flva9Moy8LZICnLwb_uCSt-h_4k5&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJCEFm0EoKPYRWRhckG1ncC44Ro9ie5Zvm1JGX-OXHJFvwTWyqeVNxrqdRenuniuj2Xu-i7P6K9Pw&oh=00_AQRCP6LrYqT48HzXXl2RoJHg9q6zGOhV5vgx5wfaBg23Lg&oe=6B0678B4",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:17-0800",
+        "id": "10100936830635952:f2f84d8d2c2638abb181dc0c22179fde"
+      },
+      {
+        "hash": "17b005fbc7a601fd4b6ceb501bec4654",
+        "name": "6.jpg",
+        "width": 1200,
+        "height": 628,
+        "original_width": 1200,
+        "original_height": 628,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/918510516_10168686660947580_766007998294279918_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=p8u-ttxbyeUQ7kNvwES8er9&_nc_oc=Adp5sw0aLusZ99gC8gRk5_zZOgsovRpgdFWc5fdRHmfO62QXKRUS2an7vNv7JRgaNhTLW2H-9CNi_10WXic_FR0N&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQLJ8TvPy9jZR3LBjUXcIUtOFWci6puP2dmPgEMIo5k8PAYFkSzJHueFuzA3mdlkBFhYMnX-uPfdjQ&oh=00_AQRAXDJI4wdVwbxFMfU5gAdeDyZ5xFwpkDv_-2ZUzLjwzw&oe=6B0679A6",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:17-0800",
+        "id": "10100936830635952:17b005fbc7a601fd4b6ceb501bec4654"
+      },
+      {
+        "hash": "08a03a57a74bd1988b282588def4d6de",
+        "name": "5.jpg",
+        "width": 1200,
+        "height": 628,
+        "original_width": 1200,
+        "original_height": 628,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/918307718_10168686661012580_5488091323771197593_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=avC_vJ-7MFgQ7kNvwHKNN6J&_nc_oc=AdoQcOH5q6H_G5ZBIvfURzi3x5vZaeNn6ogNcc-AFMqDUN_0cmZ-HBXIppdtSE3aLpU9Q4x8ZPan0h0Z-KhFUdHo&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJtMIWD-wfui7YUCbEU24uBFakuhtX7vi_-5HdmFh0MFJhXn07l7Ei5blLRy40OXhek5eR8c_TYMA&oh=00_AQQ6dnqXM1A9D3VvvRGB_IHgplc7JFhWN6gYpn3qRC0brA&oe=6B06924A",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:17-0800",
+        "id": "10100936830635952:08a03a57a74bd1988b282588def4d6de"
+      },
+      {
+        "hash": "a3656567919f8725aad682ca33d14b67",
+        "name": "7.jpg",
+        "width": 1200,
+        "height": 628,
+        "original_width": 1200,
+        "original_height": 628,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/920270545_10168686661017580_182216235897364083_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=GU2Imq6z-qcQ7kNvwEMc-mc&_nc_oc=Ado309EYuaoL-KfierVzlqnBUiWBLs4F6gGbqW0tcyATr_Yl3XfFtRuaMo9Niy2OifdbK3jK1I-bDe-VS9xm-q7t&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJ4Y8scKGlOfYYLMuNoJ_fsg8PbyuuTps1KMUBgfdMoxWhEMdTAf-uMkc_bH9ZIOhWThPo6DKsh0w&oh=00_AQSPffcNOuZQEhNltpyqsR3eZXvi4A-Pl-9QUtml26mnxw&oe=6B068D23",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:17-0800",
+        "id": "10100936830635952:a3656567919f8725aad682ca33d14b67"
+      },
+      {
+        "hash": "f3634ffe3445cb326d716b992708e676",
+        "name": "3.jpg",
+        "width": 1200,
+        "height": 628,
+        "original_width": 1200,
+        "original_height": 628,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/917493766_10168686660932580_2840833030233141707_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=PQtoEwQO35AQ7kNvwHzmSsh&_nc_oc=AdpA2jlOeXgSBYwuwgHwwpKEeCagp32JCgJ1qpdKPbIeAN8O5hsX3cJzpSbLzjQrY2cNt8ftf3JW3bZ65LYGxrQw&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQLzqul42H2875On7KSpjQBYk9SF-SyWAtj3cPj8Ha13g6x7u_laCoWA0NuxYhDNmLNyV06Jt9bNIA&oh=00_AQQsMoT4_X2PEwlGIvDD801drAb_STRpd6fxAiJ6pdU3_A&oe=6B068E70",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:17-0800",
+        "id": "10100936830635952:f3634ffe3445cb326d716b992708e676"
+      },
+      {
+        "hash": "8559a56c774a5950dfb369592de42e03",
+        "name": "1.jpg",
+        "width": 1200,
+        "height": 628,
+        "original_width": 1200,
+        "original_height": 628,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/917584559_10168686660982580_2060862648342693176_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=1em5YADbb40Q7kNvwEDQ2Mv&_nc_oc=AdoM1Plo5sv0TmMPPINyIm4x4qzK8-57KwzSNyPdIC5XCtKAa1VpGu_9bu-O8nrYWjug7tDz1en2xyRV7r-Oex7v&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQKnoaP_afbS1L9Q4-j-agyTguJHiZ2m0wTb9zhlp90bc95GHZUx_cOfpqvnNnJoa6BpCBYTluFqOw&oh=00_AQQFvViC0jKYO4Mb297XshArMYnh1qUU6axbd7QTmENBsA&oe=6B068933",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:17-0800",
+        "id": "10100936830635952:8559a56c774a5950dfb369592de42e03"
+      },
+      {
+        "hash": "2418d765cf9f0c1f619a3456c0f3a42c",
+        "name": "8.jpg",
+        "width": 1200,
+        "height": 628,
+        "original_width": 1200,
+        "original_height": 628,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/920958668_10168686660962580_472410353603896492_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=h2iEQS-go0MQ7kNvwG7lJI-&_nc_oc=AdoX8nd8zYWNedt6lqzZpW5TXpTMN_0Euv__GAqHY7Y-jMoDQ379yEEMRJjawRiQqk8T2LfTBVE1PxLbTLlwIv2O&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQLwL8MS2o_OXdOqSp7HpCo9LK6Etn0JqsozoQdI8W2_Q8GhfJ3hozdVZHh3CD4taOZbD1o5TSngHg&oh=00_AQTHwaiAZHLQ9s9FeONCndC2uVPKSHMHQUiRAf5MVKB4Yg&oe=6B067DAC",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:05:17-0800",
+        "id": "10100936830635952:2418d765cf9f0c1f619a3456c0f3a42c"
+      },
+      {
+        "hash": "e9eb1054688cb66707b371b7ce01ed91",
+        "name": "5.jpg",
+        "width": 1080,
+        "height": 1080,
+        "original_width": 1080,
+        "original_height": 1080,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/919156453_10168686657487580_2063491472306696073_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=dh9dXFp_lOwQ7kNvwFHWsOS&_nc_oc=AdpaO53kZWxj-6r2-_Kpnf_oFbZoGqnZg1qidDLtkrQn-hQnbNaJdX8OzCh4ljPigMUG4tAbjfydoyYbVFrV_Whg&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJ9bww7uMc5nwTGiEiB4XA7iOEpPLUAtwMV0cEvFR7jCW7NQTyuYG014b_vDfHW7wscD7m7Tcy77Q&oh=00_AQSW_N0oA3tJwB_dFr43pH4J7INLFziEGlwa1NXrIUgFlw&oe=6B06A3DD",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:04:48-0800",
+        "id": "10100936830635952:e9eb1054688cb66707b371b7ce01ed91"
+      },
+      {
+        "hash": "fabdfb7acdae7c46d9544deb1de2ebd8",
+        "name": "1.jpg_105",
+        "width": 1080,
+        "height": 1080,
+        "original_width": 1080,
+        "original_height": 1080,
+        "url": "https://scontent-mia3-2.xx.fbcdn.net/v/t45.1600-4/919719479_10168686657547580_6372308740621696515_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=EU7shGsUiSgQ7kNvwG92fAt&_nc_oc=AdqMPLE9hHTQMWKdtDN0LYW30WWtlT7xd6LYiw-Sdd4smQLfvKm_8ErUyC6rTuP5mygueiBra0uwVzQ9i2YLBIEV&_nc_zt=1&_nc_ht=scontent-mia3-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQInSy8M4jcUJ05Rhqo6jcZO9FCcEd83qk7Pt-ovg0C8XF0Ozr5gPQT1icr92j9tK5ZiSVKaC9aPmw&oh=00_AQRWSSWZMWEKgolk9s77FAnAS2fNR3IeSYC7ufHYrxJWkQ&oe=6B066D44",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:04:48-0800",
+        "id": "10100936830635952:fabdfb7acdae7c46d9544deb1de2ebd8"
+      },
+      {
+        "hash": "8f56974a20ee3d7e07bcfe64fed75747",
+        "name": "10.jpg",
+        "width": 1080,
+        "height": 1080,
+        "original_width": 1080,
+        "original_height": 1080,
+        "url": "https://scontent-mia3-3.xx.fbcdn.net/v/t45.1600-4/919349458_10168686657567580_7266697077249527764_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=2AwkyHcNuDQQ7kNvwGKWa3e&_nc_oc=AdohKFUPafxcZIcDwuw4tvx4-rPxmAI3r9JGjFo1W6c_TPYfAUm1WmdDmoQsaU20Cy19yx7gBQgXP0ZeJsnT8H9X&_nc_zt=1&_nc_ht=scontent-mia3-3.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJ1ML45Sr28idRRgjje6gOFaiIr_PRNwtD7HYTGiOoJsI5-W5Ko_gfgKe_o5j4ggh-dhdrUbhjyrA&oh=00_AQSlLU550vJm3I0hD8neT3sio2o9tstTNDt3lqfva-6BxQ&oe=6B06727F",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:04:48-0800",
+        "id": "10100936830635952:8f56974a20ee3d7e07bcfe64fed75747"
+      },
+      {
+        "hash": "4aa5a91351e76181a8c315f183702812",
+        "name": "3.jpg_105",
+        "width": 1080,
+        "height": 1080,
+        "original_width": 1080,
+        "original_height": 1080,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/915851716_10168686657472580_4928156244643341766_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=t5bYP7iS5EkQ7kNvwFSIqpU&_nc_oc=AdpsNZBzh1LfIeiiqILP0v2P1bUIwmnNA47O9OCTlr6ZpbP0ZHZT5e2FfvP_wbPxUG-cr4w0utDff9arz_rkq00k&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQLuIELz8GvpOLqYOwy1f5BcGXdOYVSRPxvxnambkCK6XHqV5qDcYq82HASSa46FT6YnpbNbZiNh0g&oh=00_AQTIsz1a9VzexcvUr294m_cYQUGKXRkLcXXWo0P7U1xxKw&oe=6B0676C0",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:04:48-0800",
+        "id": "10100936830635952:4aa5a91351e76181a8c315f183702812"
+      },
+      {
+        "hash": "67447ce3dd996ed3f5723ba418dc8198",
+        "name": "6.jpg_105",
+        "width": 1080,
+        "height": 1080,
+        "original_width": 1080,
+        "original_height": 1080,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/920377689_10168686657642580_12152317318280916_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=W9eS1ln_bDoQ7kNvwHqgtj_&_nc_oc=AdqZibXFBB2kv5bog3iv82IDlnTziCB9xCXSojzgVAlDEY4hnYJBIiN4SIzV20hTOZwErKOvUFHAzmB86gD5VIF3&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQKAohs2LsyzvM_LprjVbzIVmUwfER6RALAVHOVA5Vr8xQ7-Af0PolyzDSK-dL-jVso-TDnUKHU3Dw&oh=00_AQStxHzL4j4jcMxaNwAe0WHpb8j4nDmMR3nsEgR2ZBJR4Q&oe=6B069959",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:04:48-0800",
+        "id": "10100936830635952:67447ce3dd996ed3f5723ba418dc8198"
+      },
+      {
+        "hash": "f2ce10f80f90be71bb64117b145b7ead",
+        "name": "9.jpg_105",
+        "width": 1080,
+        "height": 1080,
+        "original_width": 1080,
+        "original_height": 1080,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/918289307_10168686657537580_6463630596919874753_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=YQqwDV_VMyYQ7kNvwHUjiNk&_nc_oc=AdqBbLxwrjbSFlKdVFUymjkWFKCM4RJ_4ls1dk1c7_5kiPuG81Z2sv9G0u4z2_vJEt3x2Hq5xrP-86wJc9AEoMxf&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQKOLWxAkJbqsYTy2hipccJddfj9OufeTYT7YQGzcwWWIPI9uSweu8q5vs3xPw4QLOFXaAbLkh809A&oh=00_AQQf7wRdH9cTHmvte7iJYF9nHRC4UkI-Zqn3X6YDjydsgA&oe=6B0695E8",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:04:48-0800",
+        "id": "10100936830635952:f2ce10f80f90be71bb64117b145b7ead"
+      },
+      {
+        "hash": "71e6bcc9f96affe62bb83b1a729a8cbb",
+        "name": "7.jpg_105",
+        "width": 1080,
+        "height": 1080,
+        "original_width": 1080,
+        "original_height": 1080,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/921127483_10168686657627580_2206732832624931937_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=S9fkNNOBdiwQ7kNvwGLGMyO&_nc_oc=AdoY9vui13rIpyuUmC2wK_iETUXD4VF5wqLhtPkMlhohyZzZNfVienx6Mwx1xnUCXyc3X0AbwL2RB8f7spbxUvJo&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQI7LNIhNFMSNlSfwk1ydv1KYYjCWBiM2A2kvzd66EjYw39lC0lQfYQ_TPu4G-RHlf9Anx9mSV0ArA&oh=00_AQRkN6eQT1cwRVco-UxajkUNwWufZErhcK4Wa3NYkM9Psw&oe=6B0681DE",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:04:48-0800",
+        "id": "10100936830635952:71e6bcc9f96affe62bb83b1a729a8cbb"
+      },
+      {
+        "hash": "bb6f33b470ab072a911a87af3c4bbce8",
+        "name": "2.jpg_105",
+        "width": 1080,
+        "height": 1080,
+        "original_width": 1080,
+        "original_height": 1080,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/921271632_10168686657612580_5221419461103296941_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=ipdd-Lfy85AQ7kNvwFfivc0&_nc_oc=Adry6WTP0pktvcC_gX_kUvS9_UQ3AF6nHBXom5UJBnkskxsyRoeCf9PjuGMTjtlT9WtkXl111wRoSqCjWYDyAcZK&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQK1sgYV7xwvaoPknzJbJlVbwrz7tnbed_yfyFwbymxJ3tOMjPmAYLQcvx8cXdbzfnp-9mUFI19LIQ&oh=00_AQRb8GNmdT6RfqxNkmRyfAv2Xo80sswVkRA-tudMneE-kQ&oe=6B06A361",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:04:48-0800",
+        "id": "10100936830635952:bb6f33b470ab072a911a87af3c4bbce8"
+      },
+      {
+        "hash": "a137f292f9cf0295fe1aa3d60cf4c019",
+        "name": "8.jpg_105",
+        "width": 1080,
+        "height": 1080,
+        "original_width": 1080,
+        "original_height": 1080,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/916701121_10168686657662580_6765049492160657340_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=cDD4ryA38x8Q7kNvwFTx3tG&_nc_oc=AdqrcwsoL7DgcCxPvd7l3-qYunnatR0sax5Pi4dby9kXZvb_utj_gFVJng4MfjD4wyskGEALPZzrbSJbAcZ9woFp&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQI-veHgQUa33f4yGLmA_q2sWwV-bS5zV-P_ute3LbATZByZOp127PR2X-FpgjV2Z_1wPpep12h_6g&oh=00_AQSzLa5xUpdtltPSrQyebJVB0F25Z3ar3MTBHwwCyPzOaQ&oe=6B066D65",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:04:48-0800",
+        "id": "10100936830635952:a137f292f9cf0295fe1aa3d60cf4c019"
+      },
+      {
+        "hash": "bfd4a6e761d52fd04038fb1d6b2b40de",
+        "name": "4.jpg_105",
+        "width": 1080,
+        "height": 1080,
+        "original_width": 1080,
+        "original_height": 1080,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/916701121_10168686657592580_1128018188601122109_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=ZI73pX4rIy8Q7kNvwFqRB-0&_nc_oc=AdpKYjEyNHDtGgD_RJpR7kUFCIsasw7RTto_sGk1E2raIHzKAhgDpBQuBUDkv9hCbPxpuUfRbmIH1zfbzkOLpZ-U&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQInxPLqubFnO_D7wjh4fxl7ZalHCnNfT4j4_aCd5YbuNdMLb62rPho77hf_XkqypJxpuDbxSYHvHQ&oh=00_AQTN8MEoBs4j-zSCivJCZofgmK4wTvC_qXYOdUbRTnaOOQ&oe=6B06798F",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T11:04:48-0800",
+        "id": "10100936830635952:bfd4a6e761d52fd04038fb1d6b2b40de"
+      },
+      {
+        "hash": "0fc417771a21b78c372b8d2a1a8789ff",
+        "name": "bytes",
+        "width": 2048,
+        "height": 2048,
+        "original_width": 2048,
+        "original_height": 2048,
+        "url": "https://scontent-mia3-2.xx.fbcdn.net/v/t45.1600-4/915669058_10169525166504896_7109979828382551576_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=37XnhLpOP60Q7kNvwFMO0Hf&_nc_oc=AdrvOp5m2VsHyNndGqtygxjB5m4kCBotDx1Ecb35CtlbbxfNH02kA06RFH00_FkNENre9aWH1-AN3WN641Hahz-V&_nc_zt=1&_nc_ht=scontent-mia3-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJeupv-hMw5eSzuL-ruPSSjc43fRhnXogAwve8kz3ovY7SOlgzQBQvIr-Fav3HnuYXZhs9XS0wDSw&oh=00_AQS7nzmX6tIvvQAAtrzzsjwSDHMH_sGlTCEp4s64ai__1A&oe=6B06979E",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T07:46:52-0800",
+        "id": "10100936830635952:0fc417771a21b78c372b8d2a1a8789ff"
+      },
+      {
+        "hash": "a34a09e1592ecbe67baf7b968345341a",
+        "name": "bytes",
+        "width": 1024,
+        "height": 1024,
+        "original_width": 1024,
+        "original_height": 1024,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/910830337_10169525166559896_1786404315814615128_n.png?stp=dst-jpg_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=8loJlY5yNikQ7kNvwEEIvcY&_nc_oc=AdrN_2Z29ypLF1T8cdcZZr7HRk8Hm-ziQFdfRpNF1oyzAnkFPS-riS5l1KFNk4d943UePNTnSrlq9lHyR06UZf8B&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJYTLwDoD4rz-9ivfpp8Ure8eNeLnPqh0OhBIrvviOdwPGL_nSkymT7l_tZu3Hg9yt--31qB4V8sQ&oh=00_AQTjmDnd30GE6fEKKijFgLxEtbXJlLtSDLVoJdYmK2glbQ&oe=6B067E4A",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T07:46:52-0800",
+        "id": "10100936830635952:a34a09e1592ecbe67baf7b968345341a"
+      },
+      {
+        "hash": "90527dae2f4db5e1b924241ecdecee70",
+        "name": "bytes",
+        "width": 2048,
+        "height": 2048,
+        "original_width": 2048,
+        "original_height": 2048,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/919523040_10169525166534896_7744881589578561394_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=9O58R_ldil4Q7kNvwGv_-94&_nc_oc=Adp4VVZI7yfngHaycKgiUrTle8j0MrQF-mVOb2feQVYcuc-yhYD1PBsZbDJh1j5pRB7hH0B4IQEnzMdJLAZRMG4M&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQKFfYLMczeUU29njB6ymd3MzGOLoqDeQkIV36HS62EK4TFO7Y-OWf7PxYbQ_rfFBBpN88iMWq1pGQ&oh=00_AQTA5So7FbWQlM2bJACOMT1NZ1RwuvgPAZFwXIu3zjg37w&oe=6B068626",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T07:46:52-0800",
+        "id": "10100936830635952:90527dae2f4db5e1b924241ecdecee70"
+      },
+      {
+        "hash": "22f2fc427082ca16ad672a0dc2f73fce",
+        "name": "bytes",
+        "width": 1152,
+        "height": 2048,
+        "original_width": 1152,
+        "original_height": 2048,
+        "url": "https://scontent-mia3-3.xx.fbcdn.net/v/t45.1600-4/911917319_10169525166214896_719868678730230771_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=thqg19TbIrYQ7kNvwHWwNao&_nc_oc=AdoXcGi4sy65IiYu6xpTXGJMWDhOpRNpwI0Uoz70F4bhYonMkgQ_rkz-QMBblWT0rry2mGDFQQcnCULtmXyQLN6H&_nc_zt=1&_nc_ht=scontent-mia3-3.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJQyIFCizXmP3Oi3csMOYEQvHiKgd4cP55DMZ6-jZPX4fa4QXKiFlWHqLj4T2PfUboRloGIgnlzBw&oh=00_AQSKJrMT41Wed50gpZnuOSuxVv8pjMf_fFGp_VDOT4bS_A&oe=6B06747E",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T07:46:47-0800",
+        "id": "10100936830635952:22f2fc427082ca16ad672a0dc2f73fce"
+      },
+      {
+        "hash": "819ac379293310571c40f41703c29641",
+        "name": "bytes",
+        "width": 1638,
+        "height": 2048,
+        "original_width": 1638,
+        "original_height": 2048,
+        "url": "https://scontent-mia3-3.xx.fbcdn.net/v/t45.1600-4/917867065_10169525166229896_7668930094992207775_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=6wUfEo7gJ0sQ7kNvwGzHCQF&_nc_oc=Adok4AWaRnWBe92S5svtLkFLv4qPBqbqjlq6WT4BXg0vcwrgXsm0cxt7D7mPozxJmSO1rnGejT2cXX41z_8Ns9gz&_nc_zt=1&_nc_ht=scontent-mia3-3.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQK3Uof450ztthT2Gk3ziPLu0n9ufLIcPrmSR_LpyHQ9J6NmsczzFixSlqNKeaHron8C1ODFm0qLUA&oh=00_AQSPc45sZVgKOo6ye_BkGI39mbBAwcX2eqZWU7MZDc9WCg&oe=6B066CED",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T07:46:47-0800",
+        "id": "10100936830635952:819ac379293310571c40f41703c29641"
+      },
+      {
+        "hash": "57a1e455fde423f27b04d0c2b5231554",
+        "name": "bytes",
+        "width": 1638,
+        "height": 2048,
+        "original_width": 1638,
+        "original_height": 2048,
+        "url": "https://scontent-mia3-2.xx.fbcdn.net/v/t45.1600-4/912518678_10169524356839896_90480926902703472_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=hemjvios4zkQ7kNvwFsNrwO&_nc_oc=AdpjRX06IjZ0C3Mk0y0bQDXkT2MucarBypkYdTTztpHq5rtEyzwbwQsy25X2ox5SiZr3XIGI9uq6oNynKuPzZkGa&_nc_zt=1&_nc_ht=scontent-mia3-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQLHuUfjF7mUzTiFl1XE3OR_wB1IR8drTp-FrufQfdxEn-VXYH3ZSI3fgttBoLxtN0PxpCJaN2T2uQ&oh=00_AQRUYWrzwo9zmm8W6_Bje3oaswaxEocm5wZecHaWqJk4yQ&oe=6B0692C2",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T05:12:02-0800",
+        "id": "10100936830635952:57a1e455fde423f27b04d0c2b5231554"
+      },
+      {
+        "hash": "73b73ed16fa3bc22bf48000c9e1ba2f9",
+        "name": "bytes",
+        "width": 1152,
+        "height": 2048,
+        "original_width": 1152,
+        "original_height": 2048,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/915725386_10169524356819896_6232153424466089632_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=eZtJ6ZZsKW8Q7kNvwGmgQx3&_nc_oc=AdpGBoP5iQJtQrzuekVRQP7hHAajv86PVVhalmZmUaSc65dCQQ677Ts9p5QJh9WyGIZ-eQdqYvHA-xwNHCSAoCtY&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQK9gzpgL8Ta38mqCnsWm-YdMb270kbGP2QOzmNrj3puQz6jf2PICNZwg3SI_gi5a_JAKHuS1imoqQ&oh=00_AQQb44xTB6r7lYn52T7r9lx9Ggz9pkHYH7Fwo1XJjThIXA&oe=6B069F33",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T05:12:02-0800",
+        "id": "10100936830635952:73b73ed16fa3bc22bf48000c9e1ba2f9"
+      },
+      {
+        "hash": "59de8cd19442268d09b5826b2adb654f",
+        "name": "bytes",
+        "width": 1638,
+        "height": 2048,
+        "original_width": 1638,
+        "original_height": 2048,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/917679982_10169524356359896_7621837587132142594_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=WcNAZkLr1f4Q7kNvwGNfRVM&_nc_oc=AdrUiobEgntiUwiOy236ror6lo_zx06l2pk_xRCXu4a9JcZJhsWjgD5X5_phkus93GiITM03XUEzK_klCRcCEddL&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQKT5qUw7ULGqKRs9fGwLa2qlaF0lRWm75tlZKyLa1EVT2sDPpGGjCZGcNj1P_FALxE6S7ScdwcLtg&oh=00_AQSTaABQOXUtidgbG_YM1tD4RLQE3e0BTmEY24S21pvYSA&oe=6B069FDE",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T05:11:58-0800",
+        "id": "10100936830635952:59de8cd19442268d09b5826b2adb654f"
+      },
+      {
+        "hash": "da80e5c05809659757a991b809f17a6e",
+        "name": "bytes",
+        "width": 1152,
+        "height": 2048,
+        "original_width": 1152,
+        "original_height": 2048,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/916012047_10169524356384896_9145446252516869135_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=YgSakCpHylUQ7kNvwFk4km9&_nc_oc=AdqFLsnJUBQenGT3WNfHpWH4ylvYHziiHxfDojE2-dEubNty9R3sZgd1cfXgpnTyhpQClm7X5l3Vcmi9b-I0IW15&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQLTcwi3rTKzetcb26T7RPcOgOGDiBcVKS3JVCQ4u372AWBKQ0o_dIIb8D2rTY9nVjGS0CbhQ0-YMQ&oh=00_AQSUL5kvNORSVH7xCzKR3_sWbZ507wVEvZ_OIuGi7GynWA&oe=6B068EA2",
+        "status": "ACTIVE",
+        "created_time": "2026-11-20T05:11:58-0800",
+        "id": "10100936830635952:da80e5c05809659757a991b809f17a6e"
+      },
+      {
+        "hash": "92b6d37f34556d7b2cb936af581ec5a9",
+        "name": "untitled",
+        "width": 1284,
+        "height": 1608,
+        "original_width": 1284,
+        "original_height": 1608,
+        "url": "https://scontent-mia3-3.xx.fbcdn.net/v/t45.1600-4/917540107_10168681072167580_1383002121533732876_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=1D9WLLYiurYQ7kNvwHoKCaF&_nc_oc=AdoYL9GG9BvHjby_hSxiLnDVVQeGAqWfc0S2o0htOMXkgHg6xTnqY1xO5gAm3ogO1QsMbd39OgkCJPSL9hHkJ-TJ&_nc_zt=1&_nc_ht=scontent-mia3-3.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJOEmY15U72BmhjxSwUripwQrY1hX2xQ1te-dse3PnLOZu4JSf3H6K5OvUO4sYUHGJaokIkkYQzlw&oh=00_AQSBWseN2aKSWBGLO2JFTRLxoKm0kDUIGzSm2DLar0uA3A&oe=6B0670C3",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:26:09-0800",
+        "id": "10100936830635952:92b6d37f34556d7b2cb936af581ec5a9"
+      },
+      {
+        "hash": "0b219fccf11fd5592cdd189767cdfae7",
+        "name": "untitled",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/919573530_10168681072197580_289108867545058371_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=Qk1-vKNtKuUQ7kNvwGIYMD3&_nc_oc=AdokVi_ELf882LCYXSZf8ZhGrmKaE9DvR8cY1Ue2mJ469_xyr_4CGt1jevv8E5mPg0RR3Aw2Fn0VpDl-metQEBKL&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQIg33DUgBJ_ZCdx8Dx_SPFSqbLwsEN1w5S8ZdMKO-dr2E-uvKSDjILc84bRBbrXYADehKZeLzW3Mg&oh=00_AQTroTLNmYtEROtnJ9TjoXrcayL0neEbLbqIdBHpB-RKnQ&oe=6B06887B",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:26:09-0800",
+        "id": "10100936830635952:0b219fccf11fd5592cdd189767cdfae7"
+      },
+      {
+        "hash": "2fd7c33966462e8bf882ee8debef7029",
+        "name": "untitled",
+        "width": 1916,
+        "height": 1080,
+        "original_width": 1916,
+        "original_height": 1080,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/917404793_10168681072182580_2111445284346002200_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=QiYjWXn6sA0Q7kNvwExYSW9&_nc_oc=AdrvGcYXEvKIoQwgvhDOpYiQaScs_uxXABG_AC02RHge391wGbW7kzqKRJQXQqyj6ii0GkMCIi20A6WVBE9fd1yx&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQLzvL-m9YHbFsJ2Ezyzx0pj2mTsvJ_OJgTfDztCKNjfzebrN-a2_LjIOGTcJyN8osnPJmMPrBVCwg&oh=00_AQQ-hKipsh5nQEpRdLrI83p8w4qtkKeWdLBJllm7foRyQA&oe=6B069218",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:26:09-0800",
+        "id": "10100936830635952:2fd7c33966462e8bf882ee8debef7029"
+      },
+      {
+        "hash": "619276dce24aaeab52e81920f7479e61",
+        "name": "untitled",
+        "width": 1916,
+        "height": 1080,
+        "original_width": 1916,
+        "original_height": 1080,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/917540098_10168681071497580_7177767344439959260_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=H3Ulznw1OCsQ7kNvwFhVIim&_nc_oc=Ado4XXfi3pJgwYlkJLD4GoK4mLQ0x3DNVkdmeXKbgLvs_bxTRqjmErPLrWx03T9ngXvYONFhGsLulMbi9eLSJqGF&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQIFfWBg5gqzJeNtQJmdt5LHuqDt_6oUBf2h0BfWFjhfGqfhn6NWMQjlo6nCWCIpCJpOvitxJahhRQ&oh=00_AQQ6WQRiK8QHV0vBBj6unCqlNu47rgsGvAQznYEsfU2mew&oe=6B066ED1",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:26:02-0800",
+        "id": "10100936830635952:619276dce24aaeab52e81920f7479e61"
+      },
+      {
+        "hash": "c1251331f5b59c1651a76fa4fb54482a",
+        "name": "untitled",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/918144030_10168681071527580_9112456632066980940_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=OLISD7dVH4UQ7kNvwETUmUS&_nc_oc=AdrZsUPkQjHmPHCk8E88QDCTajpPkEcxa7T29Cz_ZwSI0B04W-Tr0SlFT4fuSIutMnUSiu9LlmrP1AlrylNO9tyg&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQKYqxqVWZcU-erK8SpMttXsDu_TonEJ2UHQd_T3VkCJGye2xbfQRMrFKnNOJDAkPYIDUcpaWL3THw&oh=00_AQTMs8zFg0NY8zo-wtyGKfc5Kz94Gj50p6PW7Hnj_T6IRg&oe=6B067ACF",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:26:02-0800",
+        "id": "10100936830635952:c1251331f5b59c1651a76fa4fb54482a"
+      },
+      {
+        "hash": "51c7e3ac377d53a5e452b5dc41cc20aa",
+        "name": "untitled",
+        "width": 1284,
+        "height": 1608,
+        "original_width": 1284,
+        "original_height": 1608,
+        "url": "https://scontent-mia3-2.xx.fbcdn.net/v/t45.1600-4/917618972_10168681071507580_7079589819145917054_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=IAYZD5n-Z0wQ7kNvwGo1k6W&_nc_oc=Adrm6_lc2LKnWCQ5fgQrWiVjf9QizG_YtOUTYARjc_aRb-M1enJJF9qxtJZ-CjwLk4bcciIPVxshBN44EXUGeSVd&_nc_zt=1&_nc_ht=scontent-mia3-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQKFEgRNgFaFgUT_1_uLWE324vFyRXxRGR8crmb0j4_WFjjMd-gbt1oCqShKtig1hPJ9-AsGNmVNAQ&oh=00_AQSJQJhcw7hDqE5hInJmp-VVzhJP-pI3gx2mySydgavGIw&oe=6B06942C",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:26:02-0800",
+        "id": "10100936830635952:51c7e3ac377d53a5e452b5dc41cc20aa"
+      },
+      {
+        "hash": "4e23eb500708bee914469dab449e021c",
+        "name": "untitled",
+        "width": 1916,
+        "height": 1080,
+        "original_width": 1916,
+        "original_height": 1080,
+        "url": "https://scontent-mia3-2.xx.fbcdn.net/v/t45.1600-4/915892654_10168681071442580_287805959381414047_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=KkdPL9RWwfgQ7kNvwGx-bP1&_nc_oc=AdrUgqdotTxiFmptVW3dzWlYwv8Z14O5A5DZ-2jJatBN_gyo93eM8xvNVn5LIlUCeHryw0R3Cqvh0QKMNPtyR8rm&_nc_zt=1&_nc_ht=scontent-mia3-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJo96DOPZ2lhSktqSAfWiJw---u7O-6EwORYasyQ1UZiqDBdVRSDI80XprKA3Pn8471ev4lPBEv8g&oh=00_AQR7QrYSDm5rgUnwC-Lk7uZ_Q1zPc9IkVovhZTXcOYI6ow&oe=6B0670A4",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:26:01-0800",
+        "id": "10100936830635952:4e23eb500708bee914469dab449e021c"
+      },
+      {
+        "hash": "804ad612d33a79fa6423c41fc7d86360",
+        "name": "untitled",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/916647110_10168681071427580_2090085296737668980_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=8oDKBO_7mW4Q7kNvwG0tViD&_nc_oc=AdoI4DeRyTBYa_OJ1RXteGvFRMY1KFlVuOE5h1xYTXgPns325Xtlvi2qBGXm0LBz_f7F2Ty2-YXVfVSECjuROkd4&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQIUKEmHUy0PGRS750ku9MbshWKnhYZDD-qxh3M8PiPMQiZaDACc-H4cqL_KVeBhYlLUUWFYvHClWQ&oh=00_AQTfaNxcTGjYPE9VM_IcpDGZpndgI61lqsFIze-QYOsqOQ&oe=6B066FDF",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:26:01-0800",
+        "id": "10100936830635952:804ad612d33a79fa6423c41fc7d86360"
+      },
+      {
+        "hash": "89926beaf4f28e9203e90cb50bd196a2",
+        "name": "untitled",
+        "width": 1284,
+        "height": 1608,
+        "original_width": 1284,
+        "original_height": 1608,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/920480911_10168681071592580_6214631855599149378_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=bGpCPON9q6YQ7kNvwEGV68P&_nc_oc=AdopP2Kx7QXA28TcHLXEvJBEXIx8ktxO4-q_jFoDenNZRWgwA66ltFZCe0w1qbp1ev48011tmP5GvlxhlS2rmlVl&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQLVIKqq1B19XyP4NnVtTcZcEd92qBhsh_l5G0G2yAmWNGVrd_VSHhzotuYAiKRvEoymYaXzswt6KQ&oh=00_AQQ5olveEjTP74yAe6g_tl90JPo2k6HxqtwLLAus9U5EEg&oe=6B066DE5",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:26:01-0800",
+        "id": "10100936830635952:89926beaf4f28e9203e90cb50bd196a2"
+      },
+      {
+        "hash": "6884b530646d0de0de70a70a1ea3205d",
+        "name": "untitled",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia5-2.xx.fbcdn.net/v/t45.1600-4/917363717_10168681070867580_7710051060046641965_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=7J4k6Yyu_h4Q7kNvwF1WdYo&_nc_oc=Adpk5IAYLZlbcdTwtdB8dYFSmNU0ph9E40CsdwHbjwaAnBw4YlIxFqS2e3CKFme4mJ-HwfcYTjsqRAcjpvR_2mPX&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQKqHlWVFWh6EdfMdATkRk-0CrWjHC-GV-hHCs6uic1G5v20zBAUW6p--XzhRiyJTdw_9yUvhTPjog&oh=00_AQRxT6WpOYez2ekqXblDsaAoDjuLezVb9auX6pFiN52bPw&oe=6B069845",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:25:55-0800",
+        "id": "10100936830635952:6884b530646d0de0de70a70a1ea3205d"
+      },
+      {
+        "hash": "9e5c57e5fa3c49270daba417f45513b1",
+        "name": "untitled",
+        "width": 1284,
+        "height": 1608,
+        "original_width": 1284,
+        "original_height": 1608,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/919686475_10168681070807580_8582873445688528963_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=_PRgntXi8R0Q7kNvwE9DS3K&_nc_oc=Adpz5Fxgkso528wq-Wv1oN-wskFCCCixS4HgiL2BRxWMtMmQ_HnCccTGZtp9IJOvu0ZyDppZu9GoHwi8APOYfNJh&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQI0gULcIFndVcXE2n-rd3UtqUSIW9CNtzZO2EJ50YzbSdrqj0OyQDZCatZhAttUlp4kGd8cqnU8uQ&oh=00_AQSILzAznoS9KW2pWxx-a1GNPHezCO_6mgCr9wPrXHlxzg&oe=6B067F76",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:25:55-0800",
+        "id": "10100936830635952:9e5c57e5fa3c49270daba417f45513b1"
+      },
+      {
+        "hash": "4125d45eefd8a34a7c7ac471eb83d277",
+        "name": "untitled",
+        "width": 1916,
+        "height": 1080,
+        "original_width": 1916,
+        "original_height": 1080,
+        "url": "https://scontent-mia3-1.xx.fbcdn.net/v/t45.1600-4/916148403_10168681070852580_7504605804548553952_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=r0mHngXnH18Q7kNvwFRiXNL&_nc_oc=Adpq17Nvn5nxY3Qc8sPhU5OfvsOPb5Og_feI74a9XoMIJU23YL0u9bnnQ1VDEjERdml3pq49jVFXy5pBpKLK5WKt&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJHBghkRGlZNJ66ES1iuY-i9gY9uNCjJHEW4-Cj8qEuBBj811CVdNapCpqAdDq5CxmE0L3xVXvU-Q&oh=00_AQS1zLsJ6t72MHqx6ZoRK8i5QC8YSHDpzpvCBcTqSCgI1w&oe=6B06713B",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:25:55-0800",
+        "id": "10100936830635952:4125d45eefd8a34a7c7ac471eb83d277"
+      },
+      {
+        "hash": "c5a0af8dec150e3e4442b8a37dd9bf61",
+        "name": "untitled",
+        "width": 1080,
+        "height": 1920,
+        "original_width": 1080,
+        "original_height": 1920,
+        "url": "https://scontent-mia5-1.xx.fbcdn.net/v/t45.1600-4/916197891_10168681049042580_373710332374984529_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=jRwYk9pPXHAQ7kNvwE0LLOo&_nc_oc=AdpX_Gc42f4dTq1J6m1y2Je0m2bJDWiRqoSc_Sz95OHeYqH_vNRODxbds64wgOcKb2tO_ewQ6hBNTebSL7-ZPyeF&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AJcBmwoEAAAA&_nc_gid=nfDeyt6TEvm4UAZMWSm6BQ&_nc_tpa=Q5bMBQJCmBw8FC7t_7HoTgDz1APMe5jOyHme9zecXfoMMnqv8OAbRldOE4cLNMnj4H1cHi-spB3IXbX2bw&oh=00_AQQ6jSkQDWkc7I96JiV3wPTGEiK_DRRzyGy76RHoP2VjZw&oe=6B067B1B",
+        "status": "ACTIVE",
+        "created_time": "2026-11-19T14:21:51-0800",
+        "id": "10100936830635952:c5a0af8dec150e3e4442b8a37dd9bf61"
+      }
+    ],
+    "paging": {
+      "cursors": {
+        "before": "QVFIVHJmZA3I1ZA2ZAGeVFISDhYRUlobG9uSjdqVENuWExVM1hYQzJqUGM2eXZAPOXpPRmZAVMzFHRm1zZA3Fadm1XUE81T3VpTDZASWEJyaXp3b0JtajhxY3J0SzN3",
+        "after": "QVFIVDU2aDlUWWJTWlJnWXZAUbjNsNFZAWQ2pHeVpIbFlpckRDaHdYaU53TTlXN1BMRDAxYU12Sy14UDIxSHpkeVA4YmQ2dldKLUw4LUdqcXEtN1ltQ0dkWVdn"
+      },
+      "next": "https://graph.facebook.com/v26.0/act_10100936830635952/adimages?limit=50&fields=hash%2Cname%2Cfilename%2Cwidth%2Cheight%2Coriginal_width%2Coriginal_height%2Curl%2Cstatus%2Ccreated_time&access_token=EAAPwkmN65ooBSisM4eszLAJIpfdVk9BPI0byZBy76F5hxUtCZCMrZB6TqGzA5XqzFOBShq2kzwpjFmZCwjF4ZCpHxSp58HRUbGRexlSjdjcwIOUiv6VNNPWVTbV2NOFHJtZCMQkb2VDtofkOnhZBuh9qehrCgExjW8Vg3s3bkK6sBdLONF0i4PMd0rtzU53opVeRzBeJ18OZB2IK2berBxXm7tZAw2Dkx8gDBVrF1wgph&after=QVFIVDU2aDlUWWJTWlJnWXZAUbjNsNFZAWQ2pHeVpIbFlpckRDaHdYaU53TTlXN1BMRDAxYU12Sy14UDIxSHpkeVA4YmQ2dldKLUw4LUdqcXEtN1ltQ0dkWVdn"
+    }
+  },
+  "activities": {
+    "data": [
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:49:20+0000",
+        "object_id": "52521186521238",
+        "object_name": "Multi-Image - Copy",
+        "object_type": "ADGROUP",
+        "actor_name": "Meta",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Active\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":1},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:45:40+0000",
+        "object_id": "52521186521238",
+        "object_name": "Multi-Image - Copy",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "create_ad",
+        "event_time": "2026-11-20T20:45:07+0000",
+        "object_id": "52521186521238",
+        "object_name": "Multi-Image - Copy",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"campaign_id\":{\"mutation_input\":52520945031638,\"new\":52520945031638}}",
+        "translated_event_type": "Ad created"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:41:57+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Meta",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Active\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":1},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:39:53+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:39:18+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia5-2.xx.fbcdn.net\\/v\\/t45.1600-4\\/916701121_10168686657662580_6765049492160657340_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=cDD4ryA38x8Q7kNvwFTx3tG&_nc_oc=AdqrcwsoL7DgcCxPvd7l3-qYunnatR0sax5Pi4dby9kXZvb_utj_gFVJng4MfjD4wyskGEALPZzrbSJbAcZ9woFp&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIKyZowoH6BD-TCAO8bcsCDBLaKbpuWVI6c2uMosOltx36w6e-uwyKKM2Hi-MRy_EFmFbaxjCHrQg&oh=00_AQQX9uHfccTVXmUvF7LLVeqRNWxKjbCvV5MfDknLqeSnYQ&oe=6B066D65\",\"1297034652615845\"],\"new_value\":[\"https:\\/\\/scontent-mia3-1.xx.fbcdn.net\\/v\\/t45.1600-4\\/920377689_10168686657642580_12152317318280916_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=W9eS1ln_bDoQ7kNvwHqgtj_&_nc_oc=AdqZibXFBB2kv5bog3iv82IDlnTziCB9xCXSojzgVAlDEY4hnYJBIiN4SIzV20hTOZwErKOvUFHAzmB86gD5VIF3&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQJ0mzCyp00_GlBn8GZwxlCv3gR0IFBG2vl43F2o6jGL3l0nqZi2t8BgqgR2D0OtwXZMwPQeJVH1iQ&oh=00_AQS1DQyMlUM9ysrFQ_MQ16_18WwYhuqA18JDCg_iX05l7w&oe=6B069959\",\"2055135131861559\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:38:29+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia5-2.xx.fbcdn.net\\/v\\/t45.1600-4\\/916701121_10168686657592580_1128018188601122109_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=ZI73pX4rIy8Q7kNvwFqRB-0&_nc_oc=AdpKYjEyNHDtGgD_RJpR7kUFCIsasw7RTto_sGk1E2raIHzKAhgDpBQuBUDkv9hCbPxpuUfRbmIH1zfbzkOLpZ-U&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQKqHXAt-Mep124zgADqLzDi83yuDSi3CePILh-coQTr-U0G8zZExd9B2Bcxsj-JGNJ0Z5AZJHEiVg&oh=00_AQRIfX5E3kLVa3MNVmaJU4ObuUuuSJju59f_fyDXK5P_EA&oe=6B06798F\",\"2349244356023314\"],\"new_value\":[\"https:\\/\\/scontent-mia5-2.xx.fbcdn.net\\/v\\/t45.1600-4\\/916701121_10168686657662580_6765049492160657340_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=cDD4ryA38x8Q7kNvwFTx3tG&_nc_oc=AdqrcwsoL7DgcCxPvd7l3-qYunnatR0sax5Pi4dby9kXZvb_utj_gFVJng4MfjD4wyskGEALPZzrbSJbAcZ9woFp&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIKyZowoH6BD-TCAO8bcsCDBLaKbpuWVI6c2uMosOltx36w6e-uwyKKM2Hi-MRy_EFmFbaxjCHrQg&oh=00_AQQX9uHfccTVXmUvF7LLVeqRNWxKjbCvV5MfDknLqeSnYQ&oe=6B066D65\",\"1297034652615845\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:37:39+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Pending Process\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":17},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:37:39+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia3-2.xx.fbcdn.net\\/v\\/t45.1600-4\\/919719479_10168686657547580_6372308740621696515_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=EU7shGsUiSgQ7kNvwG92fAt&_nc_oc=AdqMPLE9hHTQMWKdtDN0LYW30WWtlT7xd6LYiw-Sdd4smQLfvKm_8ErUyC6rTuP5mygueiBra0uwVzQ9i2YLBIEV&_nc_zt=1&_nc_ht=scontent-mia3-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQKeaJH_zQe0xqwd5OY2PWODHeAFgJyCpjMUG5aWdbZPqQkf6urPrtpn3BKFwoBn1peScI39YhqHfw&oh=00_AQQl9P_Ph2Q0kIyR5QugYFnVsW3eqxVpswAUAWwHFKeQXQ&oe=6B066D44\",\"1448555543460502\"],\"new_value\":[\"https:\\/\\/scontent-mia5-2.xx.fbcdn.net\\/v\\/t45.1600-4\\/916701121_10168686657592580_1128018188601122109_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=ZI73pX4rIy8Q7kNvwFqRB-0&_nc_oc=AdpKYjEyNHDtGgD_RJpR7kUFCIsasw7RTto_sGk1E2raIHzKAhgDpBQuBUDkv9hCbPxpuUfRbmIH1zfbzkOLpZ-U&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQKqHXAt-Mep124zgADqLzDi83yuDSi3CePILh-coQTr-U0G8zZExd9B2Bcxsj-JGNJ0Z5AZJHEiVg&oh=00_AQRIfX5E3kLVa3MNVmaJU4ObuUuuSJju59f_fyDXK5P_EA&oe=6B06798F\",\"2349244356023314\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:36:49+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:36:13+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia5-1.xx.fbcdn.net\\/v\\/t45.1600-4\\/915851716_10168686657472580_4928156244643341766_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=t5bYP7iS5EkQ7kNvwFSIqpU&_nc_oc=AdpsNZBzh1LfIeiiqILP0v2P1bUIwmnNA47O9OCTlr6ZpbP0ZHZT5e2FfvP_wbPxUG-cr4w0utDff9arz_rkq00k&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIYpGHR5Hu6bINjWwWjhAp5WXEBGnYnsfOCQr5kaqqSv-z5Z5FiPYkJ0bC5LtqRJEUEY4bAkn7s8A&oh=00_AQR2tgltJSZEgdToTFsZiJmbl8GyUyWf0u-dqQW00gN1Kg&oe=6B0676C0\",\"2065244954180228\"],\"new_value\":[\"https:\\/\\/scontent-mia3-2.xx.fbcdn.net\\/v\\/t45.1600-4\\/919719479_10168686657547580_6372308740621696515_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=EU7shGsUiSgQ7kNvwG92fAt&_nc_oc=AdqMPLE9hHTQMWKdtDN0LYW30WWtlT7xd6LYiw-Sdd4smQLfvKm_8ErUyC6rTuP5mygueiBra0uwVzQ9i2YLBIEV&_nc_zt=1&_nc_ht=scontent-mia3-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQKeaJH_zQe0xqwd5OY2PWODHeAFgJyCpjMUG5aWdbZPqQkf6urPrtpn3BKFwoBn1peScI39YhqHfw&oh=00_AQQl9P_Ph2Q0kIyR5QugYFnVsW3eqxVpswAUAWwHFKeQXQ&oe=6B066D44\",\"1448555543460502\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:35:27+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Pending Process\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":17},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:35:27+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia3-1.xx.fbcdn.net\\/v\\/t45.1600-4\\/920377689_10168686657642580_12152317318280916_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=W9eS1ln_bDoQ7kNvwHqgtj_&_nc_oc=AdqZibXFBB2kv5bog3iv82IDlnTziCB9xCXSojzgVAlDEY4hnYJBIiN4SIzV20hTOZwErKOvUFHAzmB86gD5VIF3&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQJ0mzCyp00_GlBn8GZwxlCv3gR0IFBG2vl43F2o6jGL3l0nqZi2t8BgqgR2D0OtwXZMwPQeJVH1iQ&oh=00_AQS1DQyMlUM9ysrFQ_MQ16_18WwYhuqA18JDCg_iX05l7w&oe=6B069959\",\"1000183402612313\"],\"new_value\":[\"https:\\/\\/scontent-mia5-1.xx.fbcdn.net\\/v\\/t45.1600-4\\/915851716_10168686657472580_4928156244643341766_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=t5bYP7iS5EkQ7kNvwFSIqpU&_nc_oc=AdpsNZBzh1LfIeiiqILP0v2P1bUIwmnNA47O9OCTlr6ZpbP0ZHZT5e2FfvP_wbPxUG-cr4w0utDff9arz_rkq00k&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIYpGHR5Hu6bINjWwWjhAp5WXEBGnYnsfOCQr5kaqqSv-z5Z5FiPYkJ0bC5LtqRJEUEY4bAkn7s8A&oh=00_AQR2tgltJSZEgdToTFsZiJmbl8GyUyWf0u-dqQW00gN1Kg&oe=6B0676C0\",\"2065244954180228\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:33:28+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:32:51+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Active\",\"new_value\":\"Pending Process\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":1,\"new_value\":17},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:32:51+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia5-2.xx.fbcdn.net\\/v\\/t45.1600-4\\/916701121_10168686657662580_6765049492160657340_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=cDD4ryA38x8Q7kNvwFTx3tG&_nc_oc=AdqrcwsoL7DgcCxPvd7l3-qYunnatR0sax5Pi4dby9kXZvb_utj_gFVJng4MfjD4wyskGEALPZzrbSJbAcZ9woFp&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIKyZowoH6BD-TCAO8bcsCDBLaKbpuWVI6c2uMosOltx36w6e-uwyKKM2Hi-MRy_EFmFbaxjCHrQg&oh=00_AQQX9uHfccTVXmUvF7LLVeqRNWxKjbCvV5MfDknLqeSnYQ&oe=6B066D65\",\"1799191351287805\"],\"new_value\":[\"https:\\/\\/scontent-mia3-1.xx.fbcdn.net\\/v\\/t45.1600-4\\/920377689_10168686657642580_12152317318280916_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=W9eS1ln_bDoQ7kNvwHqgtj_&_nc_oc=AdqZibXFBB2kv5bog3iv82IDlnTziCB9xCXSojzgVAlDEY4hnYJBIiN4SIzV20hTOZwErKOvUFHAzmB86gD5VIF3&_nc_zt=1&_nc_ht=scontent-mia3-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQJ0mzCyp00_GlBn8GZwxlCv3gR0IFBG2vl43F2o6jGL3l0nqZi2t8BgqgR2D0OtwXZMwPQeJVH1iQ&oh=00_AQS1DQyMlUM9ysrFQ_MQ16_18WwYhuqA18JDCg_iX05l7w&oe=6B069959\",\"1000183402612313\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:30:14+0000",
+        "object_id": "52521180998838",
+        "object_name": "Multi-Video",
+        "object_type": "ADGROUP",
+        "actor_name": "Meta",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Active\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":1},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:30:04+0000",
+        "object_id": "52520945816038",
+        "object_name": "S - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Meta",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Active\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":1},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:29:55+0000",
+        "object_id": "52520945816238",
+        "object_name": "Ad 1-32 \u2014 5. Retargeting (Visitors, - Copy 4",
+        "object_type": "ADGROUP",
+        "actor_name": "Meta",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Active\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":1},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:29:49+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Meta",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Active\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":1},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:29:45+0000",
+        "object_id": "52520945816638",
+        "object_name": "Lemon - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Meta",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Active\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":1},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:29:35+0000",
+        "object_id": "52520945816438",
+        "object_name": "K - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Meta",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Active\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":1},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:28:02+0000",
+        "object_id": "52521180998838",
+        "object_name": "Multi-Video",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:28:01+0000",
+        "object_id": "52520945816238",
+        "object_name": "Ad 1-32 \u2014 5. Retargeting (Visitors, - Copy 4",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:28:00+0000",
+        "object_id": "52520945816638",
+        "object_name": "Lemon - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:28:00+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:27:59+0000",
+        "object_id": "52520945816438",
+        "object_name": "K - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:27:58+0000",
+        "object_id": "52520945816038",
+        "object_name": "S - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52520945816038",
+        "object_name": "S - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Active\",\"new_value\":\"Pending Process\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":1,\"new_value\":17},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52521180998838",
+        "object_name": "Multi-Video",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Active\",\"new_value\":\"Pending Process\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":1,\"new_value\":17},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Active\",\"new_value\":\"Pending Process\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":1,\"new_value\":17},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52520945816238",
+        "object_name": "Ad 1-32 \u2014 5. Retargeting (Visitors, - Copy 4",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Active\",\"new_value\":\"Pending Process\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":1,\"new_value\":17},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52520945816638",
+        "object_name": "Lemon - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Active\",\"new_value\":\"Pending Process\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":1,\"new_value\":17},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52520945816438",
+        "object_name": "K - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Active\",\"new_value\":\"Pending Process\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":1,\"new_value\":17},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52520945816238",
+        "object_name": "Ad 1-32 \u2014 5. Retargeting (Visitors, - Copy 4",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia3-1.xx.fbcdn.net\\/v\\/t15.5256-10\\/896074473_2547323259081811_6453561127162304238_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a86139&_nc_ohc=hh183MEqY88Q7kNvwHGTu0T&_nc_oc=AdoQ0WEkVegzQH9Gyx0lArtIUNDd16uS2UcK1MdvoJk-gC9l424vrAqnoM7cyTvnXprqPJK0XwIyNZMz_hYTmNnW&_nc_zt=23&_nc_ht=scontent-mia3-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQJ6H-4QWCcfX0BkdpPpY56rEkQdzzbk9lEgz8we15BKDMVG7dsbipxXm6QUyrHn4FD4A0qREJeTVw&oh=00_AQSvQuCI5wUdy4BFNw0rRr2y4yurf4-SUjmFPGZAkTxPyw&oe=6B06A42F\",\"Start With The Best Sellers\",\"Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30\\u0025 off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal.\",\"2274728989759393\"],\"new_value\":[\"https:\\/\\/scontent-mia3-1.xx.fbcdn.net\\/v\\/t15.5256-10\\/896074473_2547323259081811_6453561127162304238_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a86139&_nc_ohc=hh183MEqY88Q7kNvwHGTu0T&_nc_oc=AdoQ0WEkVegzQH9Gyx0lArtIUNDd16uS2UcK1MdvoJk-gC9l424vrAqnoM7cyTvnXprqPJK0XwIyNZMz_hYTmNnW&_nc_zt=23&_nc_ht=scontent-mia3-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQKMRpWqyL1EsmJe__KtOhPkAcy4eyrHrSiw_bSpXHS-rRe35I0IP5rk-1WELQ8NSv-wCKckNjM_Ng&oh=00_AQQug0MlMETTuFhrQB3h9F3Tqalp4YBSw1mNojJyaNUVkA&oe=6B06A42F\",\"Start With The Best Sellers\",\"Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30\\u0025 off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal.\",\"1084685264597311\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52520945816038",
+        "object_name": "S - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia3-3.xx.fbcdn.net\\/v\\/t15.5256-10\\/902290929_2144395543111523_2052431365070665554_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=2-RSeHoJoC4Q7kNvwG09Sq5&_nc_oc=AdrUCIyZf9Gxdshm7OaPPlSzDwg8MV-vV27QyMiijyehlUGp6t43ufTTGx_zWFw6CyZYKVl33kl9oCN6MlxmTQQV&_nc_zt=23&_nc_ht=scontent-mia3-3.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQLO2n4A0Na6SDJ21S02OdBdxEEphLiPGC806jC7LhcKKKwAjqVb1jW6Dt8NeLTMuOpR-36c7ODwlg&oh=00_AQQNIBvR4omor_RhjpD_sX1dnJKo5i0u4UW22wtDYoBiXQ&oe=6B06997C\",\"Start With The Best Sellers\",\"Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30\\u0025 off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal.\",\"1669381094691927\"],\"new_value\":[\"https:\\/\\/scontent-mia3-3.xx.fbcdn.net\\/v\\/t15.5256-10\\/902290929_2144395543111523_2052431365070665554_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=2-RSeHoJoC4Q7kNvwG09Sq5&_nc_oc=AdrUCIyZf9Gxdshm7OaPPlSzDwg8MV-vV27QyMiijyehlUGp6t43ufTTGx_zWFw6CyZYKVl33kl9oCN6MlxmTQQV&_nc_zt=23&_nc_ht=scontent-mia3-3.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIcd8ufy9esxJSqgJreXFXFku6tpqMXCmK7ycHyxPwja1EYNWwaL5U-Z3LYAZhD3co-0FT-AZCBbA&oh=00_AQS4kmR3dDwCAwBaqKz2nHZo-Qvazc-zP6h3mkVg_hZ-1g&oe=6B06997C\",\"Start With The Best Sellers\",\"Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30\\u0025 off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal.\",\"1766206294449258\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52520945816438",
+        "object_name": "K - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia3-1.xx.fbcdn.net\\/v\\/t15.5256-10\\/901500895_2512190185971684_593444806844375503_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=gL_uAYtGshMQ7kNvwHfxYvb&_nc_oc=AdrsMz2LQwj_7AWYoch9GwNhL6GDNTMbTLiUXRbC70IEp6xS_Qpuiit4bBwvpOJRsm2i8laXTVO7XP-ts9azvkoj&_nc_zt=23&_nc_ht=scontent-mia3-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQKFc2BEVTKdC9nHcFrj0yh4VzpWisUL0_OHG_ezgbjkP3VP8Nw2riIMnnDj1rfTz1FcGxyDOmU_tA&oh=00_AQQjp1FSyCidywExVBhAm9wzeQQZp72XHsMQ4DpbvI4bqw&oe=6B069D7B\",\"Start With The Best Sellers\",\"Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30\\u0025 off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal.\",\"1855383318793730\"],\"new_value\":[\"https:\\/\\/scontent-mia3-1.xx.fbcdn.net\\/v\\/t15.5256-10\\/901500895_2512190185971684_593444806844375503_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=gL_uAYtGshMQ7kNvwHfxYvb&_nc_oc=AdrsMz2LQwj_7AWYoch9GwNhL6GDNTMbTLiUXRbC70IEp6xS_Qpuiit4bBwvpOJRsm2i8laXTVO7XP-ts9azvkoj&_nc_zt=23&_nc_ht=scontent-mia3-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQLvSpxTmlP4AQgTgeltOCeK8Z_kDd6hyTmw70tCykrvQYHF-hrAigDT_jNVB_jfqv4HbVBSx8064Q&oh=00_AQS0cRtXmdcvBGg_hrz_6gna9PL669UefO0AJi72uE6sgQ&oe=6B069D7B\",\"Start With The Best Sellers\",\"Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30\\u0025 off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal.\",\"1630434762196921\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52520945816638",
+        "object_name": "Lemon - Copy 2",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia5-1.xx.fbcdn.net\\/v\\/t15.5256-10\\/902372545_1709980110508739_5029933414681192998_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=pix19NpusIYQ7kNvwFtpSqZ&_nc_oc=AdpvqA_kSc3ZrTpgVI3uCtbikDfS8PYrUOJFObiFo8GVJ18KdBKH_1ilVXVWagQ0yqcEZMHfl2FVBzbE9r8RmLPV&_nc_zt=23&_nc_ht=scontent-mia5-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIOzpgiEBYV8BvkgIu7jR4qqZux4hkEO3eeXNZyLI0MOs2jBr_y2e_H3Kgx06a9QEz1KPvU05RcGQ&oh=00_AQSu_DQ1VX9-IIHLkvz_b9npBaOfVWPStf_PcHjihzzvow&oe=6B067A7E\",\"Start With The Best Sellers\",\"Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30\\u0025 off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal.\",\"1015495741597958\"],\"new_value\":[\"https:\\/\\/scontent-mia5-1.xx.fbcdn.net\\/v\\/t15.5256-10\\/902372545_1709980110508739_5029933414681192998_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=pix19NpusIYQ7kNvwFtpSqZ&_nc_oc=AdpvqA_kSc3ZrTpgVI3uCtbikDfS8PYrUOJFObiFo8GVJ18KdBKH_1ilVXVWagQ0yqcEZMHfl2FVBzbE9r8RmLPV&_nc_zt=23&_nc_ht=scontent-mia5-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQLpVHYdsPOo-7h9cShSXeyKBsJY9AhTrDfQ1x5esm6gwpwi2c1U9ufRiZ2WIgpgRDmRrgvzlxDIYw&oh=00_AQRg2EVABkkeMEIem84KNhfJssrh8uF1wMQ2yZgTQRIbSA&oe=6B067A7E\",\"Start With The Best Sellers\",\"Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30\\u0025 off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal.\",\"2236447787298686\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia5-2.xx.fbcdn.net\\/v\\/t45.1600-4\\/916701121_10168686657662580_6765049492160657340_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=cDD4ryA38x8Q7kNvwFTx3tG&_nc_oc=AdqrcwsoL7DgcCxPvd7l3-qYunnatR0sax5Pi4dby9kXZvb_utj_gFVJng4MfjD4wyskGEALPZzrbSJbAcZ9woFp&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIKyZowoH6BD-TCAO8bcsCDBLaKbpuWVI6c2uMosOltx36w6e-uwyKKM2Hi-MRy_EFmFbaxjCHrQg&oh=00_AQQX9uHfccTVXmUvF7LLVeqRNWxKjbCvV5MfDknLqeSnYQ&oe=6B066D65\",\"1642575823912747\"],\"new_value\":[\"https:\\/\\/scontent-mia5-2.xx.fbcdn.net\\/v\\/t45.1600-4\\/916701121_10168686657662580_6765049492160657340_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=cDD4ryA38x8Q7kNvwFTx3tG&_nc_oc=AdqrcwsoL7DgcCxPvd7l3-qYunnatR0sax5Pi4dby9kXZvb_utj_gFVJng4MfjD4wyskGEALPZzrbSJbAcZ9woFp&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIKyZowoH6BD-TCAO8bcsCDBLaKbpuWVI6c2uMosOltx36w6e-uwyKKM2Hi-MRy_EFmFbaxjCHrQg&oh=00_AQQX9uHfccTVXmUvF7LLVeqRNWxKjbCvV5MfDknLqeSnYQ&oe=6B066D65\",\"1799191351287805\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_creative",
+        "event_time": "2026-11-20T20:27:23+0000",
+        "object_id": "52521180998838",
+        "object_name": "Multi-Video",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":[\"https:\\/\\/scontent-mia5-2.xx.fbcdn.net\\/v\\/t15.5256-10\\/897045130_2612347059236431_80490385006219037_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=XScrvCTjGicQ7kNvwHL3wuI&_nc_oc=AdrbOpaC0F-UTCLIismc4VyK381KiQObpHH5_oDoIBPTd_qrY75BI33rYuxOyxuQroj1dNXy5_9d85VxdTv9atRs&_nc_zt=23&_nc_ht=scontent-mia5-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQLGnrGjDrDPDcopeZj9FE3zZg3kpn42A28X7rQo-ipcRe1aL2tEbBm4CG70Z_QGKSFKn1ExMlqBqQ&oh=00_AQSXEdek9pIpPgk1AHKqMXTfVPZjEfTsSrxVhRkz4C5X-Q&oe=6B068F69\",\"Start With The Best Sellers\",\"Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30\\u0025 off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal.\",\"1892681685053002\"],\"new_value\":[\"https:\\/\\/scontent-mia5-2.xx.fbcdn.net\\/v\\/t15.5256-10\\/897045130_2612347059236431_80490385006219037_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=XScrvCTjGicQ7kNvwHL3wuI&_nc_oc=AdrbOpaC0F-UTCLIismc4VyK381KiQObpHH5_oDoIBPTd_qrY75BI33rYuxOyxuQroj1dNXy5_9d85VxdTv9atRs&_nc_zt=23&_nc_ht=scontent-mia5-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIS3KYaHjs7auKBGH1RrgBZ_rBzYFVifxpdomdQsmAyJ5LojflBMtcNP65JGljavOzBCaa198oSzA&oh=00_AQR0LtrX3K6o572XogYio96PAW_rq57obLhRxUoFyyilaw&oe=6B068F69\",\"Start With The Best\",\"Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30\\u0025 off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal.\",\"1158502713198703\"]}",
+        "translated_event_type": "Ad updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:19:19+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Meta",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Active\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":1},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:18:44+0000",
+        "object_id": "52521180998838",
+        "object_name": "Multi-Video",
+        "object_type": "ADGROUP",
+        "actor_name": "Meta",
+        "extra_data": "{\"old_value\":\"Pending Review\",\"new_value\":\"Active\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":9,\"new_value\":1},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:15:48+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "update_ad_run_status",
+        "event_time": "2026-11-20T20:15:23+0000",
+        "object_id": "52521180998838",
+        "object_name": "Multi-Video",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"old_value\":\"Pending Process\",\"new_value\":\"Pending Review\",\"campaign_id\":52520945031638,\"run_status\":{\"old_value\":17,\"new_value\":9},\"type\":\"run_status\"}",
+        "translated_event_type": "Ad status updated"
+      },
+      {
+        "event_type": "create_ad",
+        "event_time": "2026-11-20T20:14:44+0000",
+        "object_id": "52521180998838",
+        "object_name": "Multi-Video",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"campaign_id\":{\"mutation_input\":52520945031638,\"new\":52520945031638}}",
+        "translated_event_type": "Ad created"
+      },
+      {
+        "event_type": "create_ad",
+        "event_time": "2026-11-20T20:14:44+0000",
+        "object_id": "52521174794038",
+        "object_name": "Multi-Image",
+        "object_type": "ADGROUP",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"campaign_id\":{\"mutation_input\":52520945031638,\"new\":52520945031638}}",
+        "translated_event_type": "Ad created"
+      },
+      {
+        "event_type": "edit_images",
+        "event_time": "2026-11-20T19:55:23+0000",
+        "object_id": "10100936830635952",
+        "object_name": "Eat Clean Bro",
+        "object_type": "ACCOUNT",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"image_url\":\"https:\\/\\/scontent-mia5-1.xx.fbcdn.net\\/v\\/t45.1600-4\\/918573621_10168686921602580_3679123951305470216_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=RVxaSxEvF9wQ7kNvwFqIpeW&_nc_oc=AdqdPpD7mqWaxipKH5RjN7yUfWgMMTSmACydAOVGMgrImvHLaDOkX9Bf5GkCzVyLj2j5q6zHTEqRDchcyjnb_f6a&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQLXIK671w1g7cjvA9gNpRR2USZUZAuy2QrOW_q7dxPWMeAO5epVaEiRtvzMklkufTJjSLHfYMlXIQ&oh=00_AQSwSGbyIPVxkBXSwDCiY1YBmn2YaPq0g8UhWPfReR0OmQ&oe=6B067806\"}",
+        "translated_event_type": "Image edited in library"
+      },
+      {
+        "event_type": "add_images",
+        "event_time": "2026-11-20T19:55:23+0000",
+        "object_id": "10100936830635952",
+        "object_name": "Eat Clean Bro",
+        "object_type": "ACCOUNT",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"image_url\":\"https:\\/\\/scontent-mia5-1.xx.fbcdn.net\\/v\\/t45.1600-4\\/918573621_10168686921602580_3679123951305470216_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=RVxaSxEvF9wQ7kNvwFqIpeW&_nc_oc=AdqdPpD7mqWaxipKH5RjN7yUfWgMMTSmACydAOVGMgrImvHLaDOkX9Bf5GkCzVyLj2j5q6zHTEqRDchcyjnb_f6a&_nc_zt=1&_nc_ht=scontent-mia5-1.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIUq4Ed0oPt77ZkIXnHS3bD7Wr6H_68y4eaqU2ueS9cz27FCBjunfBqJOi3TQAcpBe-ncNdNFnMTg&oh=00_AQTDbCt9gEYJMmIrA9h5yk9DtmPYl9nYGU1sY3WNW3brHA&oe=6B067806\"}",
+        "translated_event_type": "Image added to the library"
+      },
+      {
+        "event_type": "edit_images",
+        "event_time": "2026-11-20T19:55:15+0000",
+        "object_id": "10100936830635952",
+        "object_name": "Eat Clean Bro",
+        "object_type": "ACCOUNT",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"image_url\":\"https:\\/\\/scontent-mia5-2.xx.fbcdn.net\\/v\\/t45.1600-4\\/918650637_10168686921082580_4560195061930265375_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=Sh0YLzdULXwQ7kNvwGQ-Imt&_nc_oc=Adq4_T3OlHRH6IJapqVicxpWCuxIKXTPFofeh9rhI529lOhXCuY9RVelC8tK0ykI9BdNjZEtT4kIVOWUf5TUX5vS&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQK2F1pgl_g6FkjwQzfXYEglbk_bAkg4Mbe4Rj4xCxUWMYEiJMc8FQZl9_Q5tvrS2l_EgKpOrYHpBg&oh=00_AQS2BItIVIrcimk4JA_nXZwKBeWEHsMeDZYidKTpPKY6cA&oe=6B069630\"}",
+        "translated_event_type": "Image edited in library"
+      },
+      {
+        "event_type": "add_images",
+        "event_time": "2026-11-20T19:55:15+0000",
+        "object_id": "10100936830635952",
+        "object_name": "Eat Clean Bro",
+        "object_type": "ACCOUNT",
+        "actor_name": "Mitch Clarke",
+        "extra_data": "{\"image_url\":\"https:\\/\\/scontent-mia5-2.xx.fbcdn.net\\/v\\/t45.1600-4\\/918650637_10168686921082580_4560195061930265375_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d5bd00&_nc_ohc=Sh0YLzdULXwQ7kNvwGQ-Imt&_nc_oc=Adq4_T3OlHRH6IJapqVicxpWCuxIKXTPFofeh9rhI529lOhXCuY9RVelC8tK0ykI9BdNjZEtT4kIVOWUf5TUX5vS&_nc_zt=1&_nc_ht=scontent-mia5-2.xx&edm=AHV8P_YEAAAA&_nc_gid=02a1EY4s81clCERxFEQPrg&_nc_tpa=Q5bMBQIB93mWj0-T9kX7A_SlHLcF6lUl4yStR_Fi4E-vXl8RizfpekGj7gl5m7z98d12lZw2zDtqnYgC_A&oh=00_AQRHm7w_Tk0dg1FFUSZEsmBUzc6uYIYkaQhPgYD3Mmw8wA&oe=6B069630\"}",
+        "translated_event_type": "Image added to the library"
+      }
+    ],
+    "paging": {
+      "cursors": {
+        "after": "cHVtYV9hbmNob3I6QVFIVFdacEY3MmZAKZAlNSeXhEdGtHbVZA0RWJ4ZAGp0bWhHYXA5dlhzeGZAER0FJem5GVUNLZAmtqdTFrTnpOOUdEZAVA3a294VU8zTmlNZATUzRkw1VWR3VVV5eVlRIzgZD"
+      },
+      "next": "https://graph.facebook.com/v26.0/act_10100936830635952/activities?limit=50&fields=event_type%2Cevent_time%2Cobject_id%2Cobject_name%2Cobject_type%2Cactor_name%2Cextra_data%2Ctranslated_event_type&access_token=EAAPwkmN65ooBSisM4eszLAJIpfdVk9BPI0byZBy76F5hxUtCZCMrZB6TqGzA5XqzFOBShq2kzwpjFmZCwjF4ZCpHxSp58HRUbGRexlSjdjcwIOUiv6VNNPWVTbV2NOFHJtZCMQkb2VDtofkOnhZBuh9qehrCgExjW8Vg3s3bkK6sBdLONF0i4PMd0rtzU53opVeRzBeJ18OZB2IK2berBxXm7tZAw2Dkx8gDBVrF1wgph&after=cHVtYV9hbmNob3I6QVFIVFdacEY3MmZAKZAlNSeXhEdGtHbVZA0RWJ4ZAGp0bWhHYXA5dlhzeGZAER0FJem5GVUNLZAmtqdTFrTnpOOUdEZAVA3a294VU8zTmlNZATUzRkw1VWR3VVV5eVlRIzgZD"
+    }
+  }
+}

@@ -1,0 +1,592 @@
+{
+  "id": "52521174794038",
+  "name": "Multi-Image",
+  "status": "ACTIVE",
+  "effective_status": "PENDING_REVIEW",
+  "configured_status": "ACTIVE",
+  "updated_time": "2026-11-20T13:19:56-0800",
+  "creative": {
+    "id": "1167395139170649",
+    "name": "IID_TEST_A_all51 2026-11-20-21dbcb81a03a2ab7dbbec82a1d21b111",
+    "image_hash": "67447ce3dd996ed3f5723ba418dc8198",
+    "media_sourcing_spec": {
+      "images": [
+        {
+          "hash": "6a7c69016cc9adea346f40fc0834034d",
+          "source": "padding",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "17b005fbc7a601fd4b6ceb501bec4654",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "HORIZONTAL"
+          ]
+        },
+        {
+          "hash": "8dad719abb3b313ad05307f40f3ac149",
+          "source": "recomposition",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "1946162d8b83af098622ded957febf4f",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "9569fdf628c92f71002f2a099801e43a",
+          "source": "padding",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "08a03a57a74bd1988b282588def4d6de",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "HORIZONTAL"
+          ]
+        },
+        {
+          "hash": "547ca87175465281384a53a202221d80",
+          "source": "recomposition",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "37a96882b1b621e1b7928cf69bee10a1",
+          "source": "recomposition",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "cefa549fcae251ed493e07370cec70c5",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "02ed3fdfa816c5d94812a3ea58739e30",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "0d55ed7308dbf1b9976aeb070092803e",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "4ac6b214b3a0ccd192682966dfac9c21",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "f2f84d8d2c2638abb181dc0c22179fde",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "HORIZONTAL"
+          ]
+        },
+        {
+          "hash": "f4a55e05f892c917eede59c11f0ea73e",
+          "source": "padding",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "HORIZONTAL"
+          ]
+        },
+        {
+          "hash": "88650f2fb12aa8fc2594343cfa6ee622",
+          "source": "padding",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "3a067698d05cbe7d91e86143321b3d9d",
+          "source": "padding",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "HORIZONTAL"
+          ]
+        },
+        {
+          "hash": "5376cd6d8fe146b69e9a511da5ba1fbf",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "3d4fd94f0365eb0183c2aa81dccb2377",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "0b1bef3dedb1631afe2d06ea68788dd2",
+          "source": "recomposition",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "5cb9871fe544bb05bf5eaf9c8abcf10b",
+          "source": "uncrop",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "4f679b60552b6515259a2bdc207a71a2",
+          "source": "recomposition",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "a3656567919f8725aad682ca33d14b67",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "HORIZONTAL"
+          ]
+        },
+        {
+          "hash": "03e6f9ef1a178080a1f0421927656cb5",
+          "source": "recomposition",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "668a6827570a6c963f2e3b3245f02910",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "2418d765cf9f0c1f619a3456c0f3a42c",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "HORIZONTAL"
+          ]
+        },
+        {
+          "hash": "d6abee20c10515f51d8edac061ef26d4",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "5a6c8740f395e8270c1613eb33524886",
+          "source": "padding",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "485f23502edc8eafe95610940d5e3db1",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "c58cae5d4be7b3dc32c19a853bc5589c",
+          "source": "padding",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "HORIZONTAL"
+          ]
+        },
+        {
+          "hash": "d6f236f905bb1b05bf1b08fe892c1f6b",
+          "source": "recomposition",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "17eb420fe4ed3abc45e5362e10e6e13b",
+          "source": "recomposition",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "f3634ffe3445cb326d716b992708e676",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "HORIZONTAL"
+          ]
+        },
+        {
+          "hash": "c8c531ef369f5af3842a847e8bf8b10c",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "0e4dc1e91dacc08fcdb1810d073dbc73",
+          "source": "recomposition",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "e4c62bd9d998e691257c066d704f723f",
+          "source": "recomposition",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "8559a56c774a5950dfb369592de42e03",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "HORIZONTAL"
+          ]
+        },
+        {
+          "hash": "868f7f135d7d3372efb652c5024e5951",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "4ca496c88379f40448651403ba74a4b7",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "HORIZONTAL"
+          ]
+        },
+        {
+          "hash": "b9ceee480796793ecb0f0e676a73a49e",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "89d5f0093ad465c8e1336bd8d9488dc9",
+          "source": "recomposition",
+          "opt_in_status": "opt_out",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "88cdc898f6958bdca80b99bc2fe8fe13",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "01a2267ad4360b8d7d1780eb89cb1b71",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "VERTICAL"
+          ]
+        },
+        {
+          "hash": "0ee5cdd2bb7880032c1083fd61361db8",
+          "source": "advertiser_uploaded_variant",
+          "opt_in_status": "opt_in",
+          "variant_types": [
+            "FULLSCREEN_VERTICAL"
+          ]
+        },
+        {
+          "hash": "4aa5a91351e76181a8c315f183702812",
+          "source": "multi_media",
+          "opt_in_status": "opt_in"
+        },
+        {
+          "hash": "71e6bcc9f96affe62bb83b1a729a8cbb",
+          "source": "multi_media",
+          "opt_in_status": "opt_in"
+        },
+        {
+          "hash": "f2ce10f80f90be71bb64117b145b7ead",
+          "source": "multi_media",
+          "opt_in_status": "opt_in"
+        },
+        {
+          "hash": "bb6f33b470ab072a911a87af3c4bbce8",
+          "source": "multi_media",
+          "opt_in_status": "opt_in"
+        },
+        {
+          "hash": "fabdfb7acdae7c46d9544deb1de2ebd8",
+          "source": "multi_media",
+          "opt_in_status": "opt_in"
+        },
+        {
+          "hash": "bfd4a6e761d52fd04038fb1d6b2b40de",
+          "source": "multi_media",
+          "opt_in_status": "opt_in"
+        },
+        {
+          "hash": "a137f292f9cf0295fe1aa3d60cf4c019",
+          "source": "multi_media",
+          "opt_in_status": "opt_in"
+        },
+        {
+          "hash": "67447ce3dd996ed3f5723ba418dc8198",
+          "source": "multi_media",
+          "opt_in_status": "opt_in"
+        }
+      ],
+      "titles": [
+        {
+          "text": "Start With The Best Sellers"
+        },
+        {
+          "text": "30% Off Your First Order"
+        },
+        {
+          "text": "Try Chicken Parm Tonight"
+        },
+        {
+          "text": "Fresh, Never-Frozen Meals"
+        },
+        {
+          "text": "Discover Bro-BQ Flavor"
+        }
+      ],
+      "bodies": [
+        {
+          "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30% off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal."
+        },
+        {
+          "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+        },
+        {
+          "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+        },
+        {
+          "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers and take 30% off as a new customer with code COVEREDBYBRO."
+        },
+        {
+          "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "New customers save 30% with code COVEREDBYBRO"
+        }
+      ]
+    },
+    "asset_feed_spec": {
+      "bodies": [
+        {
+          "text": "Not sure where to start? Go straight to the best sellers, explore bold flavors, and take 30% off your first order with code COVEREDBYBRO. Your busy week deserves an easier meal."
+        },
+        {
+          "text": "Chicken Parm, Bro-BQ or Korean Beef? Pick the flavor that sounds good tonight and try fresh, chef-prepared meals that heat in just 2\u20134 minutes when your schedule gets crowded."
+        },
+        {
+          "text": "If you want the details before you order, you can have them. Explore RD-certified nutritional transparency alongside fresh meals and choose the best seller that fits your day."
+        },
+        {
+          "text": "More than 6,000 five-star reviews are a good place to begin exploring. Browse the best sellers and take 30% off as a new customer with code COVEREDBYBRO."
+        },
+        {
+          "text": "Fresh means never frozen here. Meals are cooked daily and made without artificial preservatives, chemicals or fillers, so your first order can feel like an easy choice."
+        }
+      ],
+      "descriptions": [
+        {
+          "text": "New customers save 30% with code COVEREDBYBRO"
+        }
+      ],
+      "titles": [
+        {
+          "text": "Start With The Best Sellers"
+        },
+        {
+          "text": "30% Off Your First Order"
+        },
+        {
+          "text": "Try Chicken Parm Tonight"
+        },
+        {
+          "text": "Fresh, Never-Frozen Meals"
+        },
+        {
+          "text": "Discover Bro-BQ Flavor"
+        }
+      ],
+      "optimization_type": "DEGREES_OF_FREEDOM"
+    },
+    "object_story_spec": {
+      "page_id": "503918629684295",
+      "instagram_user_id": "17841400823656381",
+      "link_data": {
+        "link": "https://eatcleanbro.com/collections/best-sellers",
+        "caption": "eatcleanbro.com",
+        "image_hash": "67447ce3dd996ed3f5723ba418dc8198",
+        "call_to_action": {
+          "type": "SHOP_NOW"
+        }
+      }
+    },
+    "creative_sourcing_spec": {
+      "site_links_spec": [
+        {
+          "site_link_title": "BRO-BQ Crack",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/bro-bq-crack",
+          "site_link_image_hash": "6bc76386c14b2f6fd49c04514121c1db",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQLRyT32qSTfkL4us0RLR-dteV1IQjj_4L2sn6KHre7oHBGnObJlMiWUKnn0CWybN5_zwtfYmBc-3zL1fEqS88s41UQC_TJfmzUUZhPmtM6vuaMZCnlhq530zZKqovQQeEznkcPb5AzMooerAM4BWAs7"
+        },
+        {
+          "site_link_title": "Chicken Parm",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/chicken-parm-2",
+          "site_link_image_hash": "e30801dd43eb4c8313c8a4b2e83b5362",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQLd0IIi8y4BwArdZBJiBLsSPYxxXKXlKFvW9GaM3KFojEgB-4oh3IIaYx8hn_2fDSzUT1tEPXzpvRkZyyHvh3Y9kBltT5L5VSx2Myl6mTwtrYcCZFijnTXnNfpu7qoJovaQLF-DnIiR3_dzktfi1tvs"
+        },
+        {
+          "site_link_title": "Healthy Meals",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/basics-elite",
+          "site_link_image_hash": "f91fd8b0d62be5afeae150ef8bd93d79",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQJl5Mjl_KyW7TvB6pFOe5XLb9ZctrF-Li3cS-5HWihTSDD1uuzDfJwR44t5AFh7uNRSoFhCUgN5yMamESDIyXv-1gaptavGCRonNoo0wA7upTWqa4piX2cKV4MDLmyfM9zPD6uUN12xtgwpt3d8Ey77"
+        },
+        {
+          "site_link_title": "Beef Rice Bowl",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/korean-beef-and-rice-bowl",
+          "site_link_image_hash": "645c52d36a6f5772545dd8dea53bfc55",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQIEl-DVWG2c2C_BGh9PvalUgVfGBrpjjOoV0N8SetY8jxs7UuErCbcsbJIPR3PL3W7MEa-R_uz9TJSVM_v7PEadjqTtGjHJxuedThs4xuDSrmQap8jXgRZMiWdHE60UVSdlnEGT99ha_eBX_9E3mU--"
+        },
+        {
+          "site_link_title": "Lemon Chicken & Orzo",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/lemon-chicken-orzo",
+          "site_link_image_hash": "e3d5c5bbd054fce5c603b259efd2008f",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQJ3kT1gyZ9VWT1Z613b0rWvcwyN1xCSqb-BC2ys0ePND7zl6ZMFxJHUjQREiYe8H-L9nLTr6ZBzG0Z6XC8v2fcw9V_QBh4lBMF3Tw4eFaA9npOMVWI0mjucoEcId54yAcUL9hH3qAq7_PlJh9cWCX3s"
+        },
+        {
+          "site_link_title": "Meatballs Meal",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/spaghetti-and-meatballs-2",
+          "site_link_image_hash": "2350bcc980c9989a9565981389851057",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQL9olKP6fGKf-KNXX0RCguAzYyKRtKmhyf2qCWKaPz_Te1fzgA2GSFBCQ78SpwKoldwzUA9Nu48U2P7U24tWQOQ2PXuWl7BuTc6TqeUnGfOZsYUQcXAbxoRJwQp5lHxTzt9iifvXBwU0WT-dI6w-xlA"
+        },
+        {
+          "site_link_title": "Basics Elite",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/basics-elite",
+          "site_link_image_hash": "19f689fdf0f5292970e45ccae7fd419d",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQKuuiaclVr9qRO5gMb2yzb3apSj17n6KVDzY3RFuIe8H95msH8-J6qlR_F3TpeUoA2eYY-mtJfrcxDe1c8Na_rScu7nAkvsni8TOjYgFm6mP-ozYKCJqjA5gW1cwRP1vI8r42cpgfneACCfAT6rM2pH"
+        },
+        {
+          "site_link_title": "General Bro's Chicken",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/general-bros-chicken-2",
+          "site_link_image_hash": "ed25010d42b70947f4bebb1a8657c621",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQKDoc0Gy6SFXYcrmFTWfyk8eaUv8yB47sGDfo1KK537OkExvOoOC5ShxHdfBDCJd8iBjBnDQvdh1Gk6YVQ4pJiIYRyNmg7VqiptEMkMPSb3X_6o-brC4ZjjYnc8XSZEaoqE3fEKAbTuExHsOJwTXh8g"
+        },
+        {
+          "site_link_title": "Spaghetti and Meatballs",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/spaghetti-and-meatballs-2",
+          "site_link_image_hash": "b0bf08cf236fe3cde84481a36a2617be",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQIQ5Y4yIpno9P7vl8XbaB4v8IC2VKzY5wJ0hFAKBMqh0izsVfbDgdUS5FmifwFXYhf8VqeW-v3dg9fFZ0560TjiZK9opXwTEIni2p_hk5LCX_EYNdCcr-zMMO6WbX2Ouz8u097_gvMpUM5OLseRYRxr"
+        },
+        {
+          "site_link_title": "Korean Beef & Rice Bowl",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/korean-beef-and-rice-bowl",
+          "site_link_image_hash": "aed6e79c4f9e64632d733c5cf5bce624",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQJH8oUS_WnJS8tDTKFguuJfVeEKHZUiW5HU-_Wf1iGim2JxKqzeORov9Pey28CwEj3zpot3qLHFD89oNClXiZNMJyX4xv8s3QZotyX5WezuJlIaVLWmyaAf4LI2MOA8OmQhnN_32mf9wr4AurXsMxFa"
+        },
+        {
+          "site_link_title": "Chuck's Turkey Taco Bowl",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/turkey-taco-bowl",
+          "site_link_image_hash": "eb5b8ac704bed86f3a356c618b1e1add",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQK0mK5Gn-miJJQY8KfkESQYdStpr8esb2qQBZ_43glJ95Q-CIKEuP2FS6mlZA0aBWZOod8Xa6z5EgHHfxT0uCv7_rzkaG7Xoi5NiNFtDe70qib9HA-WLYsEOoHjfAfYKt-Atkbw0h_dfx0sDbTePXxO"
+        },
+        {
+          "site_link_title": "Gift Card",
+          "site_link_url": "https://eatcleanbro.com/products/gift-card-virtual",
+          "site_link_image_hash": "8dfdfc9bde3808e368e256aceb0c20fa",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQKRFeayaaiiVUwso08UvX1_aX1DOaHgP0E2JfFok-OsRnvHpFeLvpKQ1MpP9Kvx0Z3L4qxdpZ1dfpPd5BKK0T3ZdnapPzFc2DZj1Ebyl7Vpu3U-QOn-7GpC5KZaUaAJ2e5uiDLb_DiSdTLETqtPWl8E"
+        },
+        {
+          "site_link_title": "Chipotle Chili Low Carb",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/chipotle-chili-low-carb",
+          "site_link_image_hash": "c6d703ceb79921e17f0b81d209d20560",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQIPFJ7-cbzvjEyUEtm1Ll8qAawohiaoUyl_DlcWZeDAPhQQkWlf21ABOprdvh4RhJ9KkOvdXci8AUwRJJ8SIkIwitrhSDljoenlnPciTHHVPzS97Iw2ubyNS1roqSHHe9gQbtVBy4rSBaHfAZC4Z90j"
+        },
+        {
+          "site_link_title": "Teriyaki Chicken Thigh",
+          "site_link_url": "https://eatcleanbro.com/collections/best-sellers/products/teriyaki-chicken-thigh",
+          "site_link_image_hash": "20c642ab7818bb025c69eef0c7a3e2e4",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQJp8Kwtyfn3w68d08SjmEzx2BcBoH1yrA4dL43RSJkoYdUzl2w6tkDWvQoc0i47XaC6BU37jz_b8UzIawo2g5O2f2dC043L8yq59upcsoN72mAari0XyvQ7Wt759Zs_y9uJPQzNh3r7VRsKZrtpIc_x"
+        },
+        {
+          "site_link_title": "Custom Meal Builder",
+          "site_link_url": "https://eatcleanbro.com/products/custom-meal-builder",
+          "site_link_image_hash": "85919e06b4852963e40730a8d41cf8ea",
+          "site_link_image_url": "https://www.facebook.com/ads/image/?d=AQKeUm7aIo6F3MEGwmr3rnDsOpVExEDNocxjhKH-Qpb3aG2C43QGt1nI-iU-BNCpENByW0aDBeOxBnxlmhMRg2ix8GNiFM8fi-qw-JL57Docsif5gWVd-73diEV1bD_rqmR_lSkOV--QotP45G933MOw"
+        }
+      ],
+      "destination_screenshot_spec": {
+        "enroll_status": "OPT_OUT"
+      }
+    },
+    "url_tags": "?tw_source={{site_source_name}}&tw_adid={{ad.id}}"
+  }
+}
